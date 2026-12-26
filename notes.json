@@ -1,85 +1,101 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-26",
  "milestones": [
   {
    "date": "2026-08-21",
    "text": "첫 공개 — SafePic v0.1 (지도 드릴다운·지원 찾기 규칙 51개·한/영)",
-   "project": "aidpage"
+   "project": "aidpage",
+   "text_en": "First release: SafePic v0.1 (map drill-down, 51 support rules, Korean and English)"
   },
   {
    "date": "2026-08-23",
    "text": "키 없이 쓰는 기능 일괄 — 내 위치·PWA 오프라인·인쇄·읽어주기·고대비",
-   "project": "aidpage"
+   "project": "aidpage",
+   "text_en": "Features that need no API key, added together: my location, PWA offline use, print, read aloud, high contrast"
   },
   {
    "date": "2026-08-24",
    "text": "실시간 데이터 개통 — 응급실 가용병상·현재 날씨·지진통보·태풍 경로",
-   "project": "aidpage"
+   "project": "aidpage",
+   "text_en": "Live data went online: ER available beds, current weather, earthquake notices, typhoon tracks"
   },
   {
    "date": "2026-08-26",
    "text": "이름 SafePic→AidPage, 외국인 주민 안내 추가, 언어 선택 메뉴",
-   "project": "aidpage"
+   "project": "aidpage",
+   "text_en": "Renamed SafePic to AidPage, added guidance for foreign residents and a language menu"
   },
   {
    "date": "2026-08-27",
    "text": "우리 동네 위험 격자 전국 완성 — 256개 시군구, 22만 셀",
-   "project": "aidpage"
+   "project": "aidpage",
+   "text_en": "Local risk grid completed nationwide: 256 districts, 220,000 cells"
   },
   {
    "date": "2026-08-29",
    "text": "웹푸시 특보 알림 개통",
-   "project": "aidpage"
+   "project": "aidpage",
+   "text_en": "Web push alerts for weather warnings went online"
   },
   {
    "date": "2026-09-02",
    "project": "sim",
-   "text": "Simulator 1단계 — 격자 위 가는 길 위험"
+   "text": "Simulator 1단계 — 격자 위 가는 길 위험",
+   "text_en": "Simulator stage 1: route risk on the grid"
   },
   {
    "date": "2026-09-07",
    "project": "atlas",
-   "text": "도감 공개 — 시군구 255장 카드, 순위 없는 타입"
+   "text": "도감 공개 — 시군구 255장 카드, 순위 없는 타입",
+   "text_en": "Atlas released: 255 district cards, types without rankings"
   },
   {
    "date": "2026-09-14",
    "text": "AidPage Atlas 공개 — 시군구 256곳 타입 도감(09-07 도감에서 개명)",
-   "project": "atlas"
+   "project": "atlas",
+   "text_en": "AidPage Atlas released: a type atlas of 256 districts (the 09-07 atlas under a new name)"
   },
   {
    "date": "2026-09-19",
    "text": "결과 카드 v2·인쇄 한 장 v2·대신 확인 경로·대피소 문장 카드",
-   "project": "aidpage"
+   "project": "aidpage",
+   "text_en": "Result card v2, one-page print v2, a path for checking on someone's behalf, shelter sentence cards"
   },
   {
    "date": "2026-09-19",
    "project": "sim",
-   "text": "연구 샌드박스로 동결, 본 사이트는 문장 카드"
+   "text": "연구 샌드박스로 동결, 본 사이트는 문장 카드",
+   "text_en": "Frozen as a research sandbox. The main site uses sentence cards instead"
   },
   {
    "date": "2026-10-07",
    "text": "7개 언어 — 일·중·베·서·불 추가, 언어 자동 감지",
-   "project": "aidpage"
+   "project": "aidpage",
+   "text_en": "Seven languages: Japanese, Chinese, Vietnamese, Spanish and French added, with automatic language detection"
   },
   {
    "date": "2026-10-11",
    "project": "atlas",
-   "text": "v1.5 — 대피 접근 층, 기초자치단체 227곳 · 256장"
+   "text": "v1.5 — 대피 접근 층, 기초자치단체 227곳 · 256장",
+   "text_en": "v1.5: evacuation access layer, 227 basic local governments on 256 cards"
   },
   {
    "date": "2026-10-11",
    "project": "sim",
-   "text": "대피 접근 계기 — 전국 256곳 계산"
+   "text": "대피 접근 계기 — 전국 256곳 계산",
+   "text_en": "Evacuation access gauge: calculated for all 256 districts"
   },
   {
    "date": "2026-10-14",
    "project": "atlas",
-   "text": "v1.7 — 지표마다 근거 문서 한 줄, 데이터는 신청제"
+   "text": "v1.7 — 지표마다 근거 문서 한 줄, 데이터는 신청제",
+   "text_en": "v1.7: one line of source documentation for each indicator, data available on request"
   },
   {
    "date": "2026-10-14",
    "project": "sim",
-   "text": "기기 계산·옛 화면 폐기, 전국 미리 계산으로 일원화"
+   "text": "기기 계산·옛 화면 폐기, 전국 미리 계산으로 일원화",
+   "text_en": "Retired on-device calculation and the old screen, unified on nationwide precomputed results"
   }
  ],
  "entries": [
@@ -121,6 +137,28 @@
       "msg": "시나리오 확장: 지금 지내는 곳·재난 종류 질문, 안내 규칙, 고시 금액 대조"
      }
     ]
+   },
+   "en": {
+    "title": "Added guidance for where you are staying and for the type of disaster",
+    "items": [
+     "The Find support questions now include \"Where you are staying now\". You choose among the home you lived in, a shelter, temporary housing, a relative's or friend's home, and having moved somewhere else.",
+     "Under \"What kind of disaster was it?\" you can choose \"Heavy rain · typhoon · landslide\", \"Earthquake\", \"Heavy snow\", \"Strong wind · high waves\" or \"Wildfire · fire\". If you do not choose, the calculation is for heavy rain or typhoon.",
+     "In a shelter, the guidance covers the relief you can receive and its period. In temporary housing, it covers the length of stay and the fees. At a relative's or friend's home or a place you moved to, it covers giving your contact details, the tenant subsidy and public donations.",
+     "You can choose the case where an earthquake cracked walls or columns (minor damage), and the support payment and the recognition criteria are shown.",
+     "If you choose \"Wildfire · fire\", the natural-disaster amounts and the 10-day reporting deadline are not shown, and the social-disaster guidance is shown.",
+     "The first screen now has an \"I cannot go back home\" card."
+    ],
+    "why": "After a disaster, people who stay in a shelter or at a relative's home, or who have moved somewhere else, have different things to take care of and different places to ask. Until now the app did not ask where you are staying or what kind of disaster it was, so everyone got the same guidance.",
+    "how": [
+     "Before: the type of disaster was not asked, so all guidance except for heat waves and cold waves was based on heavy rain and typhoon → After: choosing earthquake, heavy snow, strong wind, or wildfire or fire gives guidance that fits that disaster",
+     "Before: natural-disaster amounts appeared even when wildfire or fire damage was entered → After: no amounts, and the social-disaster guidance and where to ask appear. Social-disaster amounts are set separately for each disaster, so they are not included.",
+     "Before: there was no option to choose for a home cracked by an earthquake → After: the minor-damage support payment, the relief allowance and the recognition criteria appear",
+     "Safety guidance for right after a disaster, such as gas and electricity checks after flooding, clearing snow and fallen power lines, is not shown once 30 days have passed since the day the disaster ended.",
+     "Increased the scenarios used for checking from 10 to 30, with reference to disaster-victim support materials from the United Nations, the United States and Japan and to Korean laws and public notices.",
+     "The on-screen text was added in seven languages. The body text of the new guidance exists only in Korean and English and is shown in English in the other languages. Everything other than Korean is AI translation and has not been checked by a native speaker.",
+     "Not yet covered: whether the home is the one you actually lived in, damage that overlaps with an earlier disaster, and power outages during a cold wave."
+    ],
+    "where": "Find support · first-screen situation cards · result screen"
    }
   },
   {
@@ -161,6 +199,27 @@
       "msg": "시나리오 확장: 지금 지내는 곳·재난 종류 질문, 안내 규칙, 고시 금액 대조"
      }
     ]
+   },
+   "en": {
+    "title": "Corrected housing damage support and relief allowance amounts to the current public notice",
+    "items": [
+     "Corrected the support payment for a totally destroyed or washed-away home to KRW 22 million to 39.5 million (by total floor area band), previously KRW 20 million to 36 million.",
+     "Corrected the support payment for a half-destroyed home to KRW 11 million to 20 million, previously KRW 10 million to 18 million. This is a value calculated from the unit costs in the public notice, so it is marked \"Estimated\".",
+     "Corrected death or missing to KRW 20 million per person, and injury to KRW 10 million for grades 1 to 7 and KRW 5 million for grades 8 to 14.",
+     "Confirmed the relief allowance as KRW 10,000 per person per day."
+    ],
+    "why": "The public notice that sets the unit costs for housing recovery changed and the support payments went up, but the old amounts remained on the site. While adding the new guidance, we checked the amounts one by one against the original public notice text.",
+    "how": [
+     "Before: totally destroyed or washed away, KRW 20 million to 36 million → After: KRW 22 million to 39.5 million. These are the unit costs in Ministry of Land, Infrastructure and Transport (MOLIT) Public Notice No. 2026-90 (국토교통부고시 제2026-90호) multiplied by the 30% support rate and converted into the amounts of Annexed Table 3 of the regulation, and they match the amounts in the August 2025 news reports on the government recovery plan.",
+     "Before: half-destroyed, KRW 10 million to 18 million → After: KRW 11 million to 20 million. Calculated the same way, and we did not find an official source that states this amount.",
+     "The support payment for minor earthquake damage (KRW 1 million per building) is also a value calculated the same way.",
+     "Before: death or missing, KRW 20 million for a head of household / KRW 10 million for a household member → After: KRW 20 million per person. Ministry of the Interior and Safety (MOIS) Public Notice No. 2026-14 (행정안전부고시 제2026-14호) makes no distinction between head of household and household member.",
+     "Before: injury, KRW 10 million for a head of household / KRW 5 million for a household member → After: KRW 10 million for grades 1 to 7 / KRW 5 million for grades 8 to 14",
+     "Before: the unit rate of the relief allowance was unconfirmed → After: KRW 10,000 per person per day. It covers 7 days for flooding or minor damage, 30 days for half destruction and 60 days for total destruction or washing away.",
+     "The tenant subsidy (up to KRW 6 million per household) and home flooding (KRW 3.5 million per household) keep the same amounts, and we confirmed them against the original public notice text.",
+     "The actual amount paid is set by the damage survey and recovery plan of the district with jurisdiction."
+    ],
+    "where": "Find support results · One line for today"
    }
   },
   {
@@ -197,6 +256,19 @@
       "msg": "수집: 기상청 API허브 특보현황 시험 수집(로그만) + 태풍 요청에 기준 시각 추가"
      }
     ]
+   },
+   "en": {
+    "title": "The Kakao chatbot no longer answers \"none\" when it could not receive emergency alerts",
+    "items": [
+     "If emergency alerts could not be received for more than 3 hours, the chatbot answers \"I can't tell\" and points you to the emergency alerts on your phone and the Safety Didimdol app.",
+     "Fixed the collection of typhoon information, which had been failing since October 28."
+    ],
+    "why": "Emergency alerts can only be received on the operator's PC, so when the PC is away from home they are not updated for hours at a time. During that time the chatbot answered that there were no emergency alerts.",
+    "how": [
+     "Before: answered that there were no emergency alerts even when collection had stopped → After: answers \"I can't tell\" if emergency alerts could not be received for more than 3 hours",
+     "Before: the typhoon information request lacked the reference time, causing errors since October 28 → After: the reference time was added, and it has worked normally since December 18"
+    ],
+    "where": "KakaoTalk channel · collection scripts"
    }
   },
   {
@@ -236,6 +308,26 @@
       "msg": "전체 검토 반영: 특보 신선도·지역 해석, 시설 목록, 공유·뒤로 가기, 안 쓰는 코드 정리"
      }
     ]
+   },
+   "en": {
+    "title": "Fixed old weather warnings shown as current and errors in weather warning areas",
+    "items": [
+     "Based on the time the weather warnings were received, the app does not say \"No warning\" once 3 hours have passed. The same applies to the Kakao chatbot.",
+     "Weather warning areas are read correctly for cities divided into gu (districts), such as Suwon, Cheongju and Jeonju, and for expressions such as \"excluding Gunwi\".",
+     "The list of nearby shelters appears even when the map server is slow or blocked.",
+     "Fixed the reporting deadline being off by one day between midnight and 9 a.m.",
+     "Even if part of the emergency room (ER) information cannot be received, the previous information is not erased.",
+     "Fixed old amounts being shown on a return visit."
+    ],
+    "why": "While reviewing the whole code again, we found a problem where the file's update time was stamped anew even when weather warning collection failed, so a day-old weather warning looked current.",
+    "how": [
+     "Before: looked at the update time of the whole file → After: looks at the time the weather warnings were received. From 3 to 12 hours the time received is shown with them, and beyond 12 hours it says \"Warning data unavailable\".",
+     "Before: in \"Gyeonggi-do (Suwon, southern Yongin)\" the cities with non-autonomous districts (gu) were left out, and \"Daegu (excluding Gunwi)\" matched only Gunwi → After: the areas in all 149 bulletins of 2026 are parsed",
+     "Also fixed landslide weather warnings on foreign-language screens, emergency alerts from other provinces being mixed in, reports being posted twice, and links pointing to a different result after going back.",
+     "Removed 100 unused strings (7 languages) and code.",
+     "Weather warnings can only be received on the operator's PC, so \"Warning data unavailable\" may appear when the PC is off."
+    ],
+    "where": "My area · Find support · KakaoTalk channel · collection scripts"
    }
   },
   {
@@ -269,6 +361,21 @@
       "msg": "문구 다듬기: 비유·대구·줄표·토막 문장 정리, 부제 변경, 공유 이미지 갱신"
      }
     ]
+   },
+   "en": {
+    "title": "Reworded the on-screen text into plain sentences",
+    "items": [
+     "Replaced metaphors and sentence fragments with sentences that show what to do.",
+     "Changed the subtitle to \"Find the support you can get after a disaster\".",
+     "Removed expressions whose basis had not been checked and descriptions of screens that had already been removed."
+    ],
+    "why": "Guidance that mixes in metaphors or is broken up by dashes is hard to understand right away in an urgent moment.",
+    "how": [
+     "Before: \"Heat warning - it's a desert here right now\" → After: \"Heat warning - stop outdoor activity and go to a nearby cooling center\"",
+     "Before: \"Morning ice - careful on stairs and slopes.\" → After: \"Stairs and slopes may be icy in the morning, so be careful.\"",
+     "Fixed 127 Korean screen texts and 30 \"One line for today\" lines, 61 English texts, and 20 each in the remaining five languages. Everything other than Korean is AI translation and has not been checked by a native speaker."
+    ],
+    "where": "All screens · Method & limits · share image"
    }
   },
   {
@@ -321,6 +428,28 @@
       "msg": "worker: 10분 예약으로 실시간 수집(live.yml)을 깨운다"
      }
     ]
+   },
+   "en": {
+    "title": "Fixed six places where people got stuck on a phone",
+    "items": [
+     "Pressing the phone's \"Back\" button returns to the previous screen (results → questions → start) without leaving the site.",
+     "Added \"Go to\" to the settings menu, so that My area, Find support and Area check can be reached on a phone too.",
+     "Fixed the language buttons in the settings menu breaking vertically.",
+     "If you press \"I’m evacuating now\" without choosing a location, the app first asks for your location, and if you say you will pick on the map, it shows a 119 call button and evacuation guidance.",
+     "In results where the reporting deadline has passed, the amount line was renamed \"Support if reported on time\" and the damage report button was removed.",
+     "In November, \"Today\" shows guidance on the autumn wildfire watch period and cold-wave preparation in place of typhoon guidance."
+    ],
+    "why": "Walking through the site on a phone screen from the standpoint of a resident visiting for the first time, we found places where people got stuck in urgent situations and in common actions.",
+    "how": [
+     "Before: pressing \"Back\" while viewing results cleared the input and left the site → After: it returns to the question screen, and pressing once more goes to the start screen",
+     "Before: on a phone only one top tab was visible, so \"Area check\" was hard to find → After: go there directly from \"Go to\" in the menu (☰)",
+     "Before: pressing \"I’m evacuating now\" without a location only put the cursor in the search box → After: \"Where are you?\" and a large \"Use my location\" button, and if you pick on the map, 119 and guidance to evacuate to higher ground",
+     "Before: even a result 477 days past the deadline still showed \"Money you may receive\" and the damage report button → After: the name was changed and the button removed (results with time left before the deadline are unchanged)",
+     "Before: \"Typhoon season\" guidance in October and November → After: typhoon guidance through October, and in November the wildfire watch period and cold-wave preparation",
+     "To guard against the problem of weather warning and weather collection running less often than scheduled, we added a mechanism in which the server wakes the collection every 10 minutes (it works once setup is finished).",
+     "The 9 new strings were added in 7 languages. Everything other than Korean is AI translation and has not yet been checked by a native speaker."
+    ],
+    "where": "Start screen · settings menu · Find support results · My area \"Today\""
    }
   },
   {
@@ -352,6 +481,19 @@
       "msg": "대피 접근 문장 카드 acc2 문구 5개 언어 번역"
      }
     ]
+   },
+   "en": {
+    "title": "The sentence card for the way to shelters can now be read in 5 languages",
+    "items": [
+     "Translated the 10 sentence card strings that had appeared in English in the Japanese, Chinese, Vietnamese, Spanish and French versions into each of those languages.",
+     "They include flood and landslide records, underpasses and tsunami evacuation guidance."
+    ],
+    "why": "Foreign residents read this text in an emergency, yet this card alone appeared in English.",
+    "how": [
+     "Before: the card text was shown in English in the 5 languages → After: shown in each language",
+     "The translations went through AI translation and an independent AI review, and have not yet been checked by a native speaker."
+    ],
+    "where": "Area check · card for the way to shelters"
    }
   },
   {
@@ -384,6 +526,20 @@
       "msg": "지연 로드 모듈 access·region을 오프라인 목록에 추가"
      }
     ]
+   },
+   "en": {
+    "title": "\"About this area\" and the evacuation access card open even when the internet is down",
+    "items": [
+     "On a device that has visited the site once, the programs for \"About this area\" and the evacuation access card can be loaded even when the internet is down.",
+     "Until now, they could not be loaded offline unless you had opened the feature beforehand."
+    ],
+    "why": "AidPage saves the app on the device so that it can be used even when communications are cut during a disaster. However, two files that are loaded when needed were missing from the save list.",
+    "how": [
+     "Before: access.js and region.js were not in the offline save list → After: saved together on the first visit",
+     "Before: loading the two files failed when the server was turned off → After: tested in a real Edge browser with the server turned off, and both loaded",
+     "Before: the version bump instructions in the contribution guide differed from actual practice → After: corrected to the actual method"
+    ],
+    "where": "\"About this area\" drawer · evacuation access sentence card · offline use"
    }
   },
   {
@@ -418,6 +574,22 @@
       "msg": "도감(Atlas)을 AidPage에서 분리 — 새 주소, 옛 주소 자동 이동"
      }
     ]
+   },
+   "en": {
+    "title": "Separated into an independent site: new address 5-jihwan.github.io/aidpage-atlas/",
+    "items": [
+     "Atlas now has its own address: https://5-jihwan.github.io/aidpage-atlas/. The content and versions (dex-v1.7, type v1.4.2) are unchanged.",
+     "If you come in through an old address (…/aidpage/atlas.html, dex.html), you are taken automatically to the same card at the new address.",
+     "Removed the type display and the Atlas link from the \"About this area\" drawer and the settings drawer of the main site (AidPage)."
+    ],
+    "why": "The main site is disaster support guidance and Atlas is district profiles. Because they differ in nature, we separated the address and the repository. Changes to both sites are recorded together in these notes.",
+    "how": [
+     "Before: atlas.html inside the main site → After: an independent site in the new repository aidpage-atlas (only the screens and the data those screens read, with administrative boundaries as a copy from that point in time)",
+     "Before: the main site's \"About this area\" had a type chip, \"Why this type\" (왜 이 타입인가) and an Atlas link → After: only factual information about the area (the 3 support previews are unchanged)",
+     "Before: a \"Type Atlas\" (타입 도감) link in the settings drawer → After: none",
+     "Moved the citation file (CITATION.cff) to the new repository and changed the address to the new location."
+    ],
+    "where": "https://5-jihwan.github.io/aidpage-atlas/ · main site \"About this area\" drawer and settings drawer"
    }
   },
   {
@@ -467,6 +639,22 @@
       "msg": "집계·제보 Durable Object 이전, Actions 고정, 응급실 재시도 축소"
      }
     ]
+   },
+   "en": {
+    "title": "Server check: fixed stalled earthquake and typhoon data, separate report and count storage",
+    "items": [
+     "Fixed a problem where earthquake and typhoon information had not been updated for a while.",
+     "Moved resident reports and the anonymous visit count to a separate store, so that reports and notifications do not stop even when requests pile up.",
+     "Tightened the request rate limit and input checks, and took down one unused feature."
+    ],
+    "why": "Applied the results of a code review and security check of the whole backend (17 items). No keys were exposed.",
+    "how": [
+     "Before: two collectors overwrote different fields of the same file → After: the latest copy is fetched before merging, and each field is saved on one line",
+     "Before: the visit count shared the same write quota as reports and notifications → After: counts and reports use a separate store (no mismatch even under simultaneous requests), and past counts are added in as they are",
+     "Before: report locations in units of about 11 m → After: stored in units of about 100 m",
+     "Re-queries of emergency room (ER) information ask again only for the areas that were missing, which saves the daily call quota."
+    ],
+    "where": "Notifications, reports, visit count display, earthquake and typhoon cards, ER card"
    }
   },
   {
@@ -499,6 +687,20 @@
       "msg": "기기 경로 계산·옛 시뮬레이터 화면 폐기"
      }
     ]
+   },
+   "en": {
+    "title": "Took down the old route screen and on-device calculation, unified on precomputation",
+    "items": [
+     "Took down the old simulator screen (sim.html) that drew lines on the grid, and left a notice at that address about where it moved.",
+     "Removed the old code that calculated routes on the phone. The rare spots with no precomputed result are guided by straight-line distance only."
+    ],
+    "why": "This is the last step of the order set in September (replace with the sentence card → nationwide calculation → retire the old screen). With two sets of calculations answering the same question, the criteria can drift apart, so we brought them into one.",
+    "how": [
+     "Before: sim.html was a research sandbox with lines → After: a notice page that tells where the calculation results went (Korean/English)",
+     "Before: with no precomputed result, the route was calculated on the phone → After: only the straight-line distance is given, and it states \"no information on the way\"",
+     "The slow walking speed was also unified at 48 m/min."
+    ],
+    "where": "sim.html, \"Local risk\" (우리 동네 위험) sentence card on the main site"
    }
   },
   {
@@ -530,6 +732,19 @@
       "msg": "같은 배포"
      }
     ]
+   },
+   "en": {
+    "title": "Calculation results go to the main site sentence card, replacing on-device calculation",
+    "items": [
+     "The main site's sentence card reads the precomputed results for all 256 districts nationwide (16 MB) directly.",
+     "The old route calculation that ran on the phone is used only when there is no precomputed result (to be retired in the next step)."
+    ],
+    "why": "After the Simulator track was changed into a \"per-place evacuation access gauge\" (September 14), the results were used only in Atlas. The same results are now also used in the personal guidance on the main site.",
+    "how": [
+     "Each cell has 3 entries of [facility number, distance, hazard bits]. The bits are deep flood record, an underpass within 150 m, flood record and landslide record area.",
+     "The old on-device calculation (sim_worker) is kept only as a fallback path → to be retired (docs/56 N7)."
+    ],
+    "where": "Sentence card in the \"Local risk\" (우리 동네 위험) tab of the main site"
    }
   },
   {
@@ -564,6 +779,22 @@
       "msg": "빌드 점검 + 가까운 3곳 계산 스크립트"
      }
     ]
+   },
+   "en": {
+    "title": "Precomputed up to the 3 nearest places and finalized the warning criteria",
+    "items": [
+     "For every cell, the routes to the 3 nearest temporary housing sites and what lies on those routes were precomputed for all 256 districts nationwide.",
+     "Decided which warnings go into the sentences by actual frequency: areas with a landslide record are included, and steep-slope sites and cell gradient are left out.",
+     "Sentence card v2 on the main site (reads precomputed results in place of on-device calculation) will be released after translations are added."
+    ],
+    "why": "The main site's sentence card currently calculates routes directly on the phone, which is slow, and its criteria (walking speed, hazard definitions) differed from those of Atlas. We set out to precompute the whole country and bring them to the same criteria.",
+    "how": [
+     "A deep flood record or an underpass on the route to the nearest place: 4.6% of residents nationwide. Such a route to all 3 nearest places: 2.4%.",
+     "Residents who pass an area with a landslide record: 1.4% (130 places) → included in the sentence warnings.",
+     "Residents who pass within 150 m of a designated steep-slope site: 14.1%. Urban embankments and retaining walls are also caught, so the warning becomes noise → left out of the sentences and left to the map layer.",
+     "Tsunami evacuation sites get a separate line only in the 27 coastal districts."
+    ],
+    "where": "Research document docs/56 §5. To be applied to the main site in the next deployment"
    }
   },
   {
@@ -608,6 +839,22 @@
       "msg": "Atlas 화면 코드 분리"
      }
     ]
+   },
+   "en": {
+    "title": "Corrected evacuation access calculation rules and names, checked Seoul landslide data",
+    "items": [
+     "Aligned the rules to remove the places where the \"All flood records\" (모든 침수 기록) share came out smaller than the \"Deep records\" (깊은 기록) share.",
+     "The evacuation access wording now states that underpasses are included.",
+     "Confirmed why all 25 districts (gu) of Seoul are \"Water\" (물): Seoul's flood records are dense, and the landslide source data has no points in Seoul."
+    ],
+    "why": "These are problems that came out of a code review and a check of the Seoul cards.",
+    "how": [
+     "Before: \"All records\" < \"Deep records\" in some districts → After: calculated with the same exclusion rule, reversals in 0 districts",
+     "Before: \"residents whose shortest route passes a deep flood record\" → After: \"…passes a deep flood record or beside an underpass\" (the calculation included underpasses from the start)",
+     "National comparison values (such as 13.6% nationwide) are not fixed on the screen and are calculated together when the data is built.",
+     "Filled in the landslide attribute that was missing from the Seoul grid (the value is 0, a gap in the source data). Securing Seoul landslide data is the next plan."
+    ],
+    "where": "\"Evacuation access\" (대피 접근) section of the Atlas card, basis line of the bars"
    }
   },
   {
@@ -653,6 +900,31 @@
       "msg": "Atlas v1.7: 지표별 근거 줄·같은 타입 목록·데이터 신청·정정"
      }
     ]
+   },
+   "en": {
+    "title": "Atlas v1.7: a one-line basis for each bar, other places of the same type, data requests",
+    "items": [
+     "Each \"Why this type\" (왜 이 타입인가) bar states in one line the official standard or basis document for its indicator (146 Korean and international documents surveyed, 13 key items checked by attempted refutation).",
+     "For indicators with no official standard, it shows \"No official standard\" (공인 기준 없음) together with how many times the national value it is.",
+     "Below the card, other places of the same type are shown in Korean alphabetical order (not a ranking).",
+     "The organized data is sent after you request it by email and we receive a usage agreement form.",
+     "Corrected a few wrong names and calculations."
+    ],
+    "why": "There was a comment that \"Why this type\" showed only the relative standard of the national top 25%, so there was no way to know what level the value is by an official standard. For each indicator we surveyed Korean and international laws, definitions by governments and international organizations, reports by public institutions and academic papers, and decided to state the basis where there is one and to write that there is none where there is not.",
+    "how": [
+     "Survey result: only two indicators have an official standard that can be applied as is to district values. They are the share of people aged 65 and over (Statistics Korea aging stages of 7, 14 and 20%) and the share of foreign residents (Ministry of the Interior and Safety, MOIS, concentrated residence areas: 10,000 people or 5%).",
+     "The disaster standards in laws (steep-slope sites at 34°, flood-trace maps, risk zone designation, landslide-vulnerable areas) apply to a single slope or zone → shown as \"Record exists\" (기록 있음), \"n statutory zones designated\" (법정 지구 n곳 지정) and \"Not compared with the average\" (평균과 견주지 않음).",
+     "One-person households, elderly one-person households, registered persons with disabilities, benefit recipients and traffic accidents have no official threshold → shown like \"No official standard · 1.8 times the national 13.6%\".",
+     "Notice under the bars: \"The top 25% is only a position within the distribution and does not mean a safety standard was exceeded\".",
+     "Before: \"Disability and children\" (장애·아동) → After: \"Registered persons with disabilities\" (등록장애인). The actual data covers only registered persons with disabilities.",
+     "Before: \"Benefit recipients and housing-vulnerable\" (수급·주거취약) → After: \"Basic livelihood benefit recipients\" (기초생활 수급권자). The actual data covers only benefit recipients.",
+     "Before: the evacuation access \"All flood records\" (모든 침수 기록) share was counted without the residents inside record areas, so in 58 districts it came out smaller than the narrower criterion (Seocho 23.7%, below 31.3%) → After: counted with the same rule, Seocho 39.6%",
+     "Before: the traffic value for Jeongeup was empty (a leftover defect from the September Jeongeup restoration) → After: 151 people per 100,000, type v1.4.2 (no type change in the other 255 districts)",
+     "After: an auxiliary line \"Such a route to all 3 nearest places\" (가까운 3곳 모두 그런 길) in evacuation access (2.4% of residents nationwide)",
+     "Before: the \"Open the first chapter\" (첫 장 열기) button in the preface was invisible, with only white text left → After: visible",
+     "Created a basis report and a basis matrix, with 1 document = 1 row (research documents, which we can also point you to when you request data)."
+    ],
+    "where": "Line under the \"Why this type\" bars on the Atlas card, \"Other places of the same type\" (같은 타입의 다른 곳) at the bottom of the card, \"If you need the organized data\" (정리된 데이터가 필요하면) in the preface, \"Evacuation access\" (대피 접근) section"
    }
   },
   {
@@ -713,6 +985,22 @@
       "msg": "스타일 3개 파일로"
      }
     ]
+   },
+   "en": {
+    "title": "Corrected Jeonnam facility codes and tidied internal structure (code review applied)",
+    "items": [
+     "Corrected the wrong code mapping for some Jeonnam counties among the Gwangju and Jeonnam facilities filled in this afternoon (added emergency rooms in Gwangyang and clean-air shelters in Gwangyang, Jangseong, Wando and Sinan).",
+     "Fixed a problem where no record was left of why the live earthquake information stopped (it now updates normally).",
+     "Split the screen code, the collectors and the facility builder into small files by function. The screens are unchanged."
+    ],
+    "why": "A full code review revealed that the Gwangju and Jeonnam code mapping table made today was wrong. The Jeonnam cities and counties were renumbered at the merger, so the last three digits did not match the old numbers. Also, a single file ran to thousands of lines, which makes such mistakes easy, so we split files over 500 lines by function.",
+    "how": [
+     "Before: 401 emergency rooms and 6,890 clean-air shelters (0 emergency rooms in Gwangyang) → After: 403 and 7,025 (Gwangyang, Jangseong, Wando and Sinan filled in)",
+     "Before: earthquake collection errors were recorded only as \"format error\", with no type → After: authentication refusal, timeout and format error are distinguished, and the earthquake and typhoon information that had been stopped since October 12 updates again",
+     "Screen code 2,387 lines → 7 files (495 lines at most), live collector 1,256 lines → 4, facility builder 1,007 lines → 3, styles 945 lines → 3.",
+     "Checked that the results are the same after the split: the facility build output is byte-identical, a real run of the collector succeeded, and the screens passed checks of neighborhood search, to-dos, Find support, language switching and the settings drawer."
+    ],
+    "where": "Facility layers on the map (Gwangju and Jeonnam), earthquake and typhoon in the live weather warning card. The rest are internal changes"
    }
   },
   {
@@ -754,6 +1042,28 @@
       "msg": "문장 카드 v2: 전국 미리 계산 읽기 + 국토부 지하차도 기준"
      }
     ]
+   },
+   "en": {
+    "title": "Shelter sentence card v2: what is on the shortest route",
+    "items": [
+     "For each of the 3 nearest temporary housing sites, a sentence tells you whether the \"shortest route\" passes an area with a deep flood record, an underpass or a landslide record.",
+     "Instead of computing directly on the phone, the card reads results computed in advance for the whole country, so it appears right away.",
+     "If the routes to all 3 nearest sites are risky, it tells you to move early, before the rain.",
+     "Added the Ministry of Land, Infrastructure and Transport (MOLIT) closure standard (15 cm of water, 5 cm for high-risk underpasses) to the underpass guidance.",
+     "The new sentences appear in Korean and English (other languages show English)."
+    ],
+    "why": "The old card counted cells, as in \"how many risk areas are on the way\", so it did not match the actual route, and it was slow because it computed on the phone. Its walking speed also differed from the one in the Atlas. The nationwide walking-network computation (Simulator) is finished, so the card was aligned to the same standard.",
+    "how": [
+     "Before: \"On the way there are n areas that flooded in the past\" → After: \"The shortest route passes a place with a record of deep flooding in the past (over 0.5 m)\"",
+     "Before: notice of n steep-slope sections → After: removed from the sentences (designated steep-slope sites include even urban retaining walls, so 1 in 7 residents gets a warning), shown only as a map layer",
+     "After: one line if the route passes an area with a landslide record (1.4% of residents nationwide)",
+     "After: a warning if the routes to all 3 nearest sites have a flood record or an underpass (2.4% of residents nationwide)",
+     "After: coastal districts get a separate line for tsunami evacuation sites",
+     "Before: slow pace 45 m/min → After: 48 m/min (0.8 m/s, the same value as the Atlas and the research)",
+     "After: the underpass sentence says \"closed to vehicles at 15 cm of water (5 cm for high-risk underpasses)\" (MOLIT administrative rule, April 2026). The explanation states that the 150 m range was set by AidPage.",
+     "After: the explanation states that 0.5 m is the depth at which Japan's Ministry of Land, Infrastructure, Transport and Tourism considers walking difficult even for adults (there is no Korean standard)"
+    ],
+    "where": "\"What is on the way to the nearest shelters\" (가까운 대피소까지 가는 길에 무엇이 있나) in the \"Local risk\" (우리 동네 위험) tab, \"Find support\" results and the \"Print one page\" sheet"
    }
   },
   {
@@ -787,6 +1097,20 @@
       "msg": "같은 배포(Atlas v1.7)에 포함"
      }
     ]
+   },
+   "en": {
+    "title": "Corrected names and basis wording (7 languages)",
+    "items": [
+     "Removed the words \"civil-defense standard\" that were attached to the walking time to shelters.",
+     "Corrected the descriptions of the area traits \"Care\" (돌봄) and \"Livelihood\" (살림) to the names of the actual data (registered persons with disabilities, persons entitled to basic livelihood benefits)."
+    ],
+    "why": "While checking the sources behind the Atlas, we confirmed that the wording on the main site also had expressions that differ from the source texts. The normal pace of 67 m/min is not a value found in civil-defense laws or guidelines. It is a common approximation of a normal walking pace (about 4 km/h).",
+    "how": [
+     "Before: \"walking 67 m/min (civil-defense standard)\" → After: \"walking 67 m/min (normal pace, about 4 km/h)\", in Korean, English, Japanese, Chinese, Vietnamese, Spanish and French",
+     "Before: Care = \"top 25% for share of people with disabilities and children\" → After: \"top 25% for share of registered persons with disabilities\"",
+     "Before: Livelihood = \"top 25% for benefit recipients and housing vulnerability\" → After: \"top 25% for share of persons entitled to basic livelihood benefits\""
+    ],
+    "where": "Source line of \"Local risk\" (우리 동네 위험), trait descriptions in the \"About this area\" drawer"
    }
   },
   {
@@ -834,7 +1158,26 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "Filled Gwangju and Jeonnam gaps: emergency rooms, clean-air shelters, police stations",
+    "items": [
+     "Filled in the emergency rooms and clean-air shelters that were empty for Gwangju and Jeonnam.",
+     "Filled in the police stations and substations that were empty for the 5 autonomous districts (gu) of Gwangju.",
+     "Replaced the saved copy again so that existing visitors also receive the new facility data.",
+     "Added a check so that a district with 0 facilities is noticed right away at build time from now on."
+    ],
+    "why": "We built and ran a new check that counts the nationwide facility layers district by district, and it showed 0 emergency rooms and 0 clean-air shelters for the whole of Gwangju and Jeonnam. District codes changed when Gwangju and Jeonnam were merged into one in July 2026, but SafeKorea was still providing some layers only under the old codes. Queries with the new codes returned empty results, so the facilities had been silently missing.",
+    "how": [
+     "Before: 0 emergency rooms in Gwangju and Jeonnam → After: 53 (nationwide 348 → 401)",
+     "Before: 0 clean-air shelters in Gwangju and Jeonnam → After: 827 (nationwide 6,063 → 6,890)",
+     "Before: 0 police stations in Dong-gu, Seo-gu, Nam-gu, Buk-gu and Gwangsan-gu of Gwangju → After: 45 (nationwide 2,256 → 2,301)",
+     "Results from the old codes are used only when the new code returns nothing, and they are placed in the new district by location so that the same facility does not appear twice.",
+     "Some counties (gun) in Jeonnam still show 0 for emergency rooms or clean-air shelters, but the source data has none there either.",
+     "New check: if any of the 256 districts is missing, the build prints its name and stops (to prevent cases like the Jeongeup omission in September)."
+    ],
+    "where": "Facility layers on the main site map (emergency rooms, clean-air shelters, police stations), Gwangju and Jeonnam"
+   }
   },
   {
    "date": "2026-10-11",
@@ -867,6 +1210,21 @@
       "msg": "대피 접근 계기: 전국 256곳 배치 + 섬 길 결함 수정 + 시군구 집계"
      }
     ]
+   },
+   "en": {
+    "title": "Evacuation access gauge: computed for 256 districts nationwide",
+    "items": [
+     "Changed direction from a personal route guidance tool to computing \"evacuation access by place\", and computed 256 districts nationwide.",
+     "Fixed a defect that attached island residents to mainland roads, and the empty facility data in the reorganized districts (gu)."
+    ],
+    "why": "In the September review (docs/30), we decided to change the simulator from \"a route tool for one person\" into \"a gauge that measures whether the residents of an area can reach a designated facility on foot\". After the Gwanak and Jinan prototype in October, it was extended to the whole country.",
+    "how": [
+     "On the OpenStreetMap walking network, computed for each cell (H3) the shortest route to the nearest temporary housing site and a route that avoids flood records.",
+     "Indicators: % of residents whose shortest route passes by a deep flood record (0.5 m+) or an underpass, and % of residents more than 30 and 60 minutes away at a slow pace (48 m/min).",
+     "Before: island residents were attached to the largest road cluster, the mainland (Ongjin 100%) → After: island road clusters are kept, Ongjin 12.6%",
+     "The results are published as the \"Evacuation access\" (대피 접근) layer of Atlas v1.5."
+    ],
+    "where": "\"Evacuation access\" section and map mode on the Atlas card (computed results). The computation tool itself is for research"
    }
   },
   {
@@ -899,7 +1257,21 @@
      }
     ]
    },
-   "project": "atlas"
+   "project": "atlas",
+   "en": {
+    "title": "Atlas v1.5: evacuation access layer",
+    "items": [
+     "Atlas v1.5: shows the share of residents who would have difficulty reaching temporary housing on foot in a water-related disaster, in an \"Evacuation access\" (대피 접근) section and on the map.",
+     "Atlas: a \"227 basic local governments · 256 cards\" (기초자치단체 227곳 · 256장) label and a \"Why 256 cards?\" (왜 256장?) explanation, a note on ordinances for Jeju's administrative cities, and a collapsible list."
+    ],
+    "why": "The evacuation access computation for 256 districts nationwide (the Simulator track) was finished, so it was added to the Atlas card as one section. People often asked \"there are 227 basic local governments, so why 256 cards\", so the label was changed as well.",
+    "how": [
+     "Atlas before: no evacuation access information → After: the card shows \"% of residents whose shortest route passes a deep flood record\" (가장 짧은 길이 깊은 침수 기록을 지나는 주민 %) and \"% of residents more than 1 hour away at a slow pace\" (느린 걸음 1시간 넘는 주민 %), plus a map mode",
+     "Atlas: a \"may differ from reality\" note for 9 districts with many islands or village roads missing from the map, and a \"do not use this to compare areas\" note on every card.",
+     "Atlas before: only \"256 cards\" was shown → After: \"227 basic local governments · 256 cards\" and a window that explains the difference"
+    ],
+    "where": "\"Evacuation access\" section at the bottom of the Atlas card and the \"Evacuation access\" map mode, top of the Atlas"
+   }
   },
   {
    "date": "2026-10-11",
@@ -932,7 +1304,22 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "Filled facility gaps in the reorganized districts",
+    "items": [
+     "Filled in the temporary housing, police stations, pharmacies and other facilities that were empty in the 7 districts (gu) of Incheon and Hwaseong newly created by the July 2026 reorganization.",
+     "Downloaded the facility data again for Gwangju, Jeonnam and other places where old empty results had remained, so the numbers of police stations, public health centers and steep-slope sites went up.",
+     "Replaced the saved copy so that existing visitors also receive the new facility data."
+    ],
+    "why": "While computing evacuation access for 256 districts nationwide, we noticed places with odd results. Tracing the cause turned up two things. Some layers of the SafeKorea facility data returned empty results when queried with the codes of the districts (gu) newly created by the July 2026 reorganization, and some areas still had the empty results downloaded in August. Also, in island areas, the roads of islands not connected by a bridge were left out of the computation.",
+    "how": [
+     "Before: 0 temporary housing sites in 7 districts (gu) including Yeongjong-gu, Seohae-gu and Dongtan-gu → After: Yeongjong 15, Seohae 76, Dongtan 53 and others (nationwide 15,576 → 15,888)",
+     "Before: 2,010 police stations · 2,350 public health centers → After: 2,256 · 2,832 (no district decreased)",
+     "Before: a facility file that had been downloaded once was not downloaded again → After: this release replaced the saved copy, so it switches to the new data"
+    ],
+    "where": "Shelter and facility layers on the main site map (Incheon, Hwaseong, Gwangju, Jeonnam and others)"
+   }
   },
   {
    "date": "2026-10-08",
@@ -957,6 +1344,20 @@
     ],
     "where": "연구 문서 docs/53·54. 공개 화면 없음.",
     "commits": []
+   },
+   "en": {
+    "title": "Gwanak and Jinan prototype: \"routes that flood\" in the city, \"a long way\" in rural areas",
+    "items": [
+     "Tested the evacuation access computation first in two places, Gwanak-gu and Jinan-gun.",
+     "Made a pedestrian-view playback screen (walk.html) for research and presentations (no public link)."
+    ],
+    "why": "Before starting the nationwide computation, we wanted to check whether the indicators show a meaningful difference.",
+    "how": [
+     "Gwanak: 18.1% of residents have a shortest route that passes a flood record (8.0% a deep record), and 0.1% are more than 1 hour away at a slow pace.",
+     "Jinan: 0% for deep flood records, and 49% more than 1 hour away at a slow pace.",
+     "Conclusion: combining the two problems into one index makes each hide the other → the two indicators are reported separately."
+    ],
+    "where": "Research documents docs/53·54. No public screen"
    }
   },
   {
@@ -1007,7 +1408,33 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "Multilingual follow-up fixes and translation review",
+    "items": [
+     "Fixed a problem where Korean sentences were mixed into the result screen in foreign languages.",
+     "The last language you chose is now kept even if you switch languages quickly.",
+     "The highlight in the language row on the first screen now follows the chosen language.",
+     "Browsers set to Traditional Chinese now open in English instead of Simplified Chinese.",
+     "Reviewed the translations in 5 languages with AI and corrected 256 places, including 6 mistranslations of the reporting deadline.",
+     "Made the KakaoTalk channel guidance match the facts: it answers only if you type in Korean."
+    ],
+    "why": "After the 7 languages were released, a code review found that results viewed in a foreign language showed only the to-do and deadline sentences in Korean, and that switching languages on a slow connection let the earlier choice overwrite the new one later. Then an AI reviewer for each language reviewed the translations in 5 languages by comparing back-translations, and critical mistranslations of the reporting deadline turned up in several languages.",
+    "how": [
+     "Before: in Japanese results, the to-do and deadline sentences were in Korean and item names and amounts were in English → After: for every language other than Korean, these are all in English (matching the translation notice)",
+     "Before: pressing \"日本語\" and then \"한국어\" (Korean) right away switched back to Japanese a moment later → After: the last language chosen is kept",
+     "Before: if the dictionary arrived late, the language chosen in the meantime was ignored and the screen changed to the initial language → After: it changes only when the user has not chosen a language",
+     "Before: \"한국어\" (Korean) was highlighted in the language row on the first screen no matter what was chosen → After: the chosen language is highlighted",
+     "Before: zh-TW and zh-HK browsers got Simplified Chinese → After: they open in English (Traditional Chinese is not supported yet), and Cantonese voices are excluded from read aloud",
+     "After: screen readers read the top language button together with the current language, as in \"日本語\" followed by \"언어 / Language\"",
+     "After: English is no longer mixed in when a string is missing on the Korean screen",
+     "Before: in Spanish, French, Vietnamese and Chinese, the deadline read as \"before that day\" or \"10 days later\" → After: \"by that day at the latest\" (that day included)",
+     "Before: Spanish \"over 65\" → After: \"65 or older\" (age 65 also qualifies)",
+     "Before: the KakaoTalk examples in the foreign-language versions were translated, so the chatbot could not understand them → After: Korean keywords are kept as they are with the meaning in parentheses, plus a note saying \"answers in Korean only\"",
+     "Before: \"D-6\" in the first to-do box was fixed in every language → After: written per language (French J-6, Vietnamese Còn 6 ngày)"
+    ],
+    "where": "Top 🌐 language button, language row on the first screen, \"Do this first\" box in \"Find support\" results viewed in a foreign language"
+   }
   },
   {
    "date": "2026-10-07",
@@ -1049,7 +1476,30 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "7 languages and a reworked language selector",
+    "items": [
+     "Added Japanese, Chinese (Simplified), Vietnamese, Spanish and French (7 languages including Korean and English).",
+     "The app checks the browser language and opens in the matching language from the start. If the language is not supported, it opens in English.",
+     "The language button now shows the current language together with the English word, as in \"🌐 한국어 · Language\" (Korean · Language).",
+     "The first screen lists the 7 languages, each written in its own language (no flags).",
+     "Added a notice to the first screen and the results of the foreign-language versions: \"This is a translation and the Korean original prevails, item names and amounts are in English\".",
+     "Japanese, Chinese and Vietnamese are displayed in Noto Sans fonts (loaded only when that language is chosen).",
+     "The translations are machine-translation drafts and have not yet been reviewed by native speakers."
+    ],
+    "why": "The top button read \"🌐 언어\" (Language), so visitors who do not know Korean had trouble recognizing it, and automatic browser-language detection looked only at Korean and English, so English came up even for a visitor on a Japanese-language phone (docs/50). The languages were widened to match Chinese and Vietnamese, which rank 1st and 2nd among foreigners staying in Korea, and the languages the government translates emergency alerts into (Chinese, Vietnamese, Japanese).",
+    "how": [
+     "Before: 2 languages, Korean and English → After: 7 with Japanese, Chinese (Simplified), Vietnamese, Spanish and French added (the 5 are machine-translation drafts, 788 strings each, not yet reviewed)",
+     "Before: Korean if the browser was not ko/en → After: opens from the start in the browser language if it is one of the 7, otherwise in English",
+     "Before: top button \"🌐 언어\" (Language) → After: shows the current language together with the English word, as in \"🌐 한국어 · Language\" (the English screen shows \"🌐 English\")",
+     "Before: a \"한국어/English\" (Korean/English) toggle at the top right of the first screen → After: the first screen lists the 7 languages, each written in its own language (日本語, 中文 and so on), with no flags",
+     "After: a notice on the first screen of the foreign-language versions, \"This is a translation and the Korean original prevails, many programs require resident registration or foreign resident registration\", and a notice at the head of the results, \"Item names, amounts and the legal basis are shown in English\"",
+     "After: Japanese=Noto Sans JP, Chinese=Noto Sans SC and Vietnamese=Noto Sans fonts are loaded only when that language is chosen (loading for Korean users is unchanged)",
+     "After: added one sentence to the \"Method & limits\" tab, \"Civil-defense shelter information is copied as is from Ministry of the Interior and Safety (MOIS) public data, and in a civil-defense emergency such as an air raid, follow the Safety Didimdol app and emergency alerts\" (docs/51 security review)"
+    ],
+    "where": "First screen (7 language buttons, translation notice), 🌐 language button in the top menu, English notice at the head of the result screen, civil-defense shelter sentence in the \"Method & limits\" tab"
+   }
   },
   {
    "date": "2026-10-06",
@@ -1094,7 +1544,27 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "Simplified first screen of results, and a heat-wave and cold-wave card",
+    "items": [
+     "Shortened the first screen of \"Find support\" results so that the key points show first.",
+     "Renamed the tab to \"Area check\".",
+     "Added a new situation card for heat waves and cold waves.",
+     "Corrected the conditions for the TV license fee and high school tuition reductions, and added a rule for livelihood support for farm households."
+    ],
+    "why": "Exhausted disaster victims had to read all five long boxes on the result screen, so what they see first was cut down to \"one thing to do and one line about money\" (no content was deleted, it was only moved). The rules were compared with 12 cases from the official guidance for the July 2025 heavy rain in Sancheong and Seosan, and errors in conditions were corrected (recall 70.7%→75.1%, missed conditions 6→0).",
+    "how": [
+     "Before: the \"What you may receive\" box showed the total and all items expanded → After: one line, \"Money you may receive about KRW 5.5 million + α\", and an ⓘ (a note that amounts are raised in a major disaster, KRW 3.5 million → 7 million in the July 2025 heavy rain)",
+     "Before: 5 boxes were listed (support items, documents, if a condition differs, welfare services, process) → After: folded into a single \"More detail (for helpers and staff)\". In \"Checking for someone else\" mode it is expanded from the start.",
+     "Before: the social-disaster boundary sentence and the disclaimer in full → After: one line each, \"Wildfires, fires and other social disasters follow different rules\" and \"Estimates only. Your city or county decides\" (the full text appears when you open \"Sources and dates\")",
+     "Before: tab name \"Local risk\" (우리 동네 위험) → After: \"Area check\" (the subtitle of \"I want to prepare\" on the first screen also changed to \"Area check, insurance\")",
+     "After: added the situation card \"Too hot or too cold (Shelters, health, support)\". April to September is treated as heat wave and the rest of the year as cold wave, and shelter guidance and the heat-wave and cold-wave rules appear on screen for the first time.",
+     "Before: TV license fee exemption for \"households whose home was totally destroyed\" → After: \"Households in a Special Disaster Zone whose damage report has been confirmed, 2 months\" (Article 44 of the Enforcement Decree of the Broadcasting Act (방송법 시행령), and the commission's resolution for each disaster)",
+     "Before: high school tuition reduction for \"all affected households\" → After: \"Households whose home was totally destroyed, half-destroyed or washed away (tenants included), households that were only flooded are excluded\". Newly added 2 items for households with 50% or more damage in farming, fishing or forestry: tuition exemption and livelihood support."
+    ],
+    "where": "Top of the \"Find support\" result screen (the money line, \"More detail\"), situation card list (\"Too hot or too cold\"), top tab name (\"Area check\")"
+   }
   },
   {
    "date": "2026-09-28",
@@ -1133,7 +1603,23 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "Fixed empty emergency room information",
+    "items": [
+     "Fixed a problem where emergency room (ER) information was empty in 39 non-autonomous districts (gu, as in ○○-si △△-gu).",
+     "Changes to administrative divisions are now detected automatically."
+    ],
+    "why": "When ER information was fetched, the names of non-autonomous districts written without a space, such as \"수원시장안구\" (Suwon-si Jangan-gu), were used in the query as they were, so empty responses came back. These were handled as silent omissions rather than errors, so only 182 of the 256 districts were filled (all 39 non-autonomous districts were empty). There was also no way to notice an administrative reorganization (such as the Gwangju and Jeonnam merger) when one happened.",
+    "how": [
+     "Before: the \"ERs accepting patients now\" section was always empty for non-autonomous districts (39 of them, such as Jangan-gu in Suwon-si) → After: the query uses the name of the parent city (Suwon-si), and the same result is shown for all of its districts (gu)",
+     "Before: empty responses disappeared without any record → After: the number of \"0 results\" responses is counted and logged separately, so a query term that does not match shows up right away at the next collection",
+     "After: the number of queries fell from 256 to 230 per run, so it stays reliably within 690 a day (limit 1,000). Sejong-si is single-tier, so it is queried with the district field left blank.",
+     "After: if an unknown area code or name appears in weather warning, emergency alert or air quality responses, the daily check logs a \"suspected administrative division change\" warning (data collection is not blocked)",
+     "After: a manual run of data collection now starts right away regardless of the time slot (until now manual runs were discarded as \"not a slot\")"
+    ],
+    "where": "\"ERs accepting patients now\" section of the \"My area\" panel (cities that have non-autonomous districts). Administrative division detection is for operational checks and does not appear on screen"
+   }
   },
   {
    "date": "2026-09-21",
@@ -1196,7 +1682,29 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "Safety wording cleanup and link repair",
+    "items": [
+     "Underground civil-defense shelters are no longer recommended for water-related disasters such as heavy rain and typhoons.",
+     "Added a \"natural disaster scope\" sentence to the results, a \"designated site\" label for shelters and a \"no record ≠ safe\" note.",
+     "Fixed a problem where the storm and flood insurance guidance link led to a \"page not found\".",
+     "Changed 16 legal basis links from the agency's home page to the article or the official guidance page.",
+     "Fixed a problem where weather observations from two days earlier were shown as if they were today's.",
+     "Added a data status page, an open data guide and a contribution document."
+    ],
+    "why": "99.5% of civil-defense shelters are underground, so recommending them during heavy rain or flooding is dangerous, yet the situation cards were turning them on automatically (D11). The results also had no natural disaster scope sentence, so victims of wildfires and fires could misunderstand the amounts (D7). Fixed along with these were the storm and flood insurance link, which led to a \"page not found\" after the Ministry of the Interior and Safety (MOIS) reorganized its menus, and the problem of showing weather from two days earlier as if it were today's after data collection had stopped.",
+    "how": [
+     "Before: the \"I’m evacuating now\" and \"Before the rain\" cards turned on civil-defense shelters automatically → After: changed to temporary housing and community centers, and during heavy rain, flooding or typhoons underground civil-defense shelters are also left out of the \"Nearby\" list",
+     "After: added the text \"⚠ Underground facility. Do not use it in heavy rain, flooding or typhoons\" to the civil-defense shelter popup, and \"These are designated sites. Check with the community center whether one is open now\" to shelters and cooling/warming centers",
+     "Before: a flood history of 0 was shown as a green \"ok\" → After: \"This means there is no record, not that it is safe\". Added one line to the results and the printout, \"Based on natural disaster programs, social disasters such as wildfires and fires are different\".",
+     "Before: the \"How to enroll\" link on the insurance card went to a MOIS \"page not found\" → After: restored to the program overview and product guide pages",
+     "Before: 16 legal basis links pointed only to the agency's home page → After: they point to the article or the official guidance page. Checked against the source text, including the 2026 energy voucher amounts (KRW 295,200 for 1 person to KRW 701,300 for 4 or more).",
+     "Before: even when collection had stopped, the weather card was stamped with the run time, so observations from two days earlier looked like \"now\" → After: once an observation is more than 6 hours old, the card shows \"Weather data is too old to show (last observation …)\"",
+     "After: added a data status page (status.html), an open data guide (data.html), contribution and security documents, and 3 issue templates. Restoring a shared link now works after 6 seconds even when map tiles are blocked."
+    ],
+    "where": "\"Nearby\" and weather cards in the \"My area\" panel and facility popups on the map, scope sentence below the \"Find support\" results and the printout, insurance card link, sentence in the \"About\" (소개) tab"
+   }
   },
   {
    "date": "2026-09-19",
@@ -1226,6 +1734,18 @@
       "msg": "대피소 접근 문장 카드(S0) · sim.html 연구 샌드박스로 동결"
      }
     ]
+   },
+   "en": {
+    "title": "Frozen as a research sandbox: the main site uses sentences only",
+    "items": [
+     "The simulator that draws route lines was kept only in the sim.html research sandbox and frozen.",
+     "The main site describes the 3 nearest temporary housing sites in sentences only, with no lines."
+    ],
+    "why": "Drawing a line risks being read as directions that say \"go this way\", and the practical benefit (a detour of a few minutes) was small as well (September 14 review). So the two were split: sentences only on the main site, lines for research.",
+    "how": [
+     "Before: the main site linked to the simulator → After: the main site has the sentence card, and the screen with lines is only on sim.html (research sandbox banner)"
+    ],
+    "where": "Top banner on sim.html, sentence card in the \"Local risk\" (우리 동네 위험) tab of the main site"
    }
   },
   {
@@ -1304,7 +1824,29 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "Result card v2, checking for someone else, and shelter sentences",
+    "items": [
+     "Result card v2: the \"Do this first\" box is at the top, and the rest is a one-line summary plus folded sections.",
+     "\"Print one page\" v2: a Support, Amount and Where table, documents to prepare, and a \"To the officer\" box.",
+     "A \"Checking for someone else\" card on the first screen: check on behalf of family, then print and pass it on.",
+     "The 3 nearest temporary housing sites are described in sentences, with the minutes on foot and the flood history on the way.",
+     "Fixed a problem where the read aloud button made no sound.",
+     "Added a \"What it covers\" (무엇을 다루나) definition and an explanation of the name AID to the \"About\" (소개) tab."
+    ],
+    "why": "After the practitioner feedback, the result screen was long, so \"what to do right now\" was buried, and there was no path for people checking on behalf of family or neighbors. There were also problems with the read aloud button making no sound and with the header line missing from the printout.",
+    "how": [
+     "Before: results were a list of boxes → After: the \"Do this first\" box is at the top (4 variants, such as \"File the damage report by month ○, day ○\" / \"○ days have passed, ask now anyway\"), followed by the Report → Survey → Payment steps, and the rest is a summary plus folded sections",
+     "Before: the printout was the screen as it was → After: a Support, Amount and Where table plus a legal basis line for each item, \"Documents to prepare\", a \"To the officer\" box (the decision belongs to the department in charge, the 10-day deadline can be extended), and the header line restored",
+     "Before: no on-behalf option on the first screen → After: the first card is \"Checking for someone else (Family, neighbours, caseworkers)\", on-behalf results have a \"Pass it on (print, send, link)\" bar, and the printout has name, relation and phone fields",
+     "Before: guidance to the simulator that draws route lines → After: the 3 nearest temporary housing sites are described in a sentence, \"○ min on foot, ○ places with flood history on the way, ○ underpasses\" (underground civil-defense shelters excluded)",
+     "Before: the read aloud 🔊 button made no sound when pressed → After: it reads sentence by sentence in a voice that matches the language, and results start from \"Do this first\". If there is no voice, it points to the device settings.",
+     "After: the \"About\" tab has a \"What it covers\" definition and the expansion AID=Assistance Information for Disasters, and the subtitle \"Safety that fits my situation\" → \"A guide to disaster support programs, on one page\"",
+     "After: the top tab row on mobile scrolls sideways smoothly, and a touch that starts in a horizontally scrolling area no longer pulls the sheet up"
+    ],
+    "where": "First card on the first screen, \"Find support\" result screen (\"Do this first\", \"Pass it on\", shelter sentence card, 🔊), \"Print one page\" sheet, \"About\" (\"Method & limits\") tab"
+   }
   },
   {
    "date": "2026-09-17",
@@ -1333,7 +1875,18 @@
      }
     ]
    },
-   "project": "atlas"
+   "project": "atlas",
+   "en": {
+    "title": "Restored Jeongeup-si: 256 districts",
+    "items": [
+     "Restored Jeongeup-si, which was missing from Atlas, so there are now 256 districts."
+    ],
+    "why": "The district index had 256 districts, but Atlas had 255 cards. The download of the resident-registration one-person household table for Jeongeup-si had failed, which left its population values empty, and as a chain effect its type was missing too.",
+    "how": [
+     "Before: Atlas had 255 districts (Jeongeup-si missing) → After: Jeongeup-si restored, 256 districts, unit toggle 256/230. Primary type changes among the existing 255 districts: 0 (only slight shifts in 2 secondary types, 4 features and 7 \"Near\" (근접) lists)."
+    ],
+    "where": "Atlas Jeongeup-si card, the \"View method\" (방법 보기) unit toggle"
+   }
   },
   {
    "date": "2026-09-17",
@@ -1371,7 +1924,22 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "Mobile improvements: \"Method & limits\" tab, tilt buttons, scrolling",
+    "items": [
+     "On mobile, the \"Method & limits\" tab is now visible and \"More\" has moved to the top of the drawer.",
+     "Added map tilt ± buttons and made panel scrolling smoother."
+    ],
+    "why": "Colleague feedback: on mobile the basis, limits and method are not visible, the map tilt is hard to adjust on a phone or trackpad, and scrolling through the information stutters.",
+    "how": [
+     "Before: the \"Method & limits\" tab was hidden on mobile → After: visible in the tab row (horizontal scroll plus edge fade)",
+     "Before: \"More\" in the settings drawer was toward the bottom → After: moved to the top of the drawer",
+     "After: added tilt ±15° buttons to the map (pressing one turns off auto-follow)",
+     "Before: panel scrolling stuttered → After: the background blur was removed so scrolling is smoother, and bottom-sheet dragging takes over only at the very top or in the collapsed state, so ordinary scrolling is left to the browser"
+    ],
+    "where": "Atlas (atlas.html) card count, the top tab row and settings drawer on mobile, the tilt buttons in the controls on the right of the map"
+   }
   },
   {
    "date": "2026-09-14",
@@ -1421,7 +1989,23 @@
      }
     ]
    },
-   "project": "atlas"
+   "project": "atlas",
+   "en": {
+    "title": "Renamed to AidPage Atlas · national support threshold layer · \"View method\"",
+    "items": [
+     "Renamed the Atlas to \"AidPage Atlas\" (the old address redirects automatically).",
+     "Added a national support threshold layer and a recorded outcomes layer to Atlas.",
+     "In Atlas \"View method\" (방법 보기), you can try changing the cutoff and the unit yourself."
+    ],
+    "why": "We decided on \"AidPage Atlas\" as the name in place of \"도감\" (illustrated guide). To Atlas, which had only area types, we added \"how large the damage must be for this area to receive national support\" (the threshold) and the actual records. We published anonymous visit counts in the About tab, which made operations more transparent, and also fixed a problem where the collector had stopped for two days because of push failures.",
+    "how": [
+     "Before: dex.html, \"도감\" (illustrated guide) → After: atlas.html, \"AidPage Atlas\" (the old address redirects automatically and the hash is kept)",
+     "After: Atlas cards have a \"National support threshold\" (국가 지원 문턱) box (fiscal capacity index, the regulation's Article 5 threshold of KRW 2.6 billion to 5.7 billion, the declaration criterion) and \"Recorded outcomes\" (기록된 결과, Disaster Yearbook 2012 to 2024, labeled as not a prediction), and there is a \"Support threshold\" (지원 문턱) map mode",
+     "After: \"View method · for reviewers\" (방법 보기 · 심사자용) in the Atlas left rail, where changing the cutoff (p70/p75/p80/p85) or the unit (229/230) brings up an \"Under this criterion\" (이 기준에서) box on the card and a \"Changed\" (바뀜) marker on the map",
+     "Before: statutory amounts to one decimal place → After: to two decimal places (neighborhood: 8.25억, KRW 825 million)"
+    ],
+    "where": "Atlas (atlas.html) cards, map modes and left rail, the visit count line at the very bottom of the About (\"Method & limits\") tab on the main site"
+   }
   },
   {
    "date": "2026-09-14",
@@ -1462,7 +2046,20 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "Published anonymous visit counts",
+    "items": [
+     "Anonymous visit counts (today, this month, this year, total) are now published in the About tab."
+    ],
+    "why": "We decided on \"AidPage Atlas\" as the name in place of \"도감\" (illustrated guide). To Atlas, which had only area types, we added \"how large the damage must be for this area to receive national support\" (the threshold) and the actual records. We published anonymous visit counts in the About tab, which made operations more transparent, and also fixed a problem where the collector had stopped for two days because of push failures.",
+    "how": [
+     "After: one line at the bottom of the About tab, \"Visits today ○ · this month ○ · this year ○ · total ○ (anonymous count)\". Only first contact per question, self or proxy, and the province level are counted, and nothing at district level or below is received.",
+     "Before: the visit count took 2 to 5 seconds when the About tab was opened → After: shown immediately, using a 10-minute cache plus prefetching",
+     "Per the commit description: fixed a problem where the home PC collector could not push from September 12 because of a file being worked on, which left 79 real-time data items backed up."
+    ],
+    "where": "Atlas (atlas.html) cards, map modes and left rail, the visit count line at the very bottom of the About (\"Method & limits\") tab on the main site"
+   }
   },
   {
    "date": "2026-09-12",
@@ -1498,7 +2095,20 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "Link from the area drawer to the Atlas",
+    "items": [
+     "You can now go straight to the Atlas from the area drawer with \"View this area's card in the Atlas\" (도감에서 이 지역 카드 보기)."
+    ],
+    "why": "You could go from the Atlas to the area drawer, but there was no way from the drawer to the Atlas, so the two-way link was broken.",
+    "how": [
+     "After: added a \"View this area's card in the Atlas →\" link below \"Why this type\" (왜 이 타입인가) in the area drawer (Korean and English)",
+     "After: the Atlas opened from the link carries over the language you were using (the link value takes priority over the saved language)",
+     "Per the commit description: excluded the research folders of original and derived Disaster Yearbook CSV files so that they are not uploaded to the repository."
+    ],
+    "where": "The \"About this area\" tab of the area drawer in \"My area\", below the \"Why this type\" block"
+   }
   },
   {
    "date": "2026-09-11",
@@ -1529,7 +2139,21 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "Strengthened \"Why it was made\" in the About tab",
+    "items": [
+     "Added evidence of information-delivery failure and benefit take-up research to \"Why it was made\" (왜 만들었나) in the About tab."
+    ],
+    "why": "\"Why it was made\" in the About tab began by saying that the schemes are scattered, so its grounds were weak, and the \"five layers\" written in the text did not match the actual six layers.",
+    "how": [
+     "Before: the first paragraph said \"Support is scattered across five layers\" → After: \"Disaster information does not arrive in time: no emergency alert was sent in 41.8% of 67 major disasters, average 1 hour 39 minutes (Board of Audit and Inspection, October 2025)\"",
+     "Before: \"five layers\" → After: states \"the six layers of law → presidential decree annexed table → ministry public notice → indirect support from 17 agencies → relief fund regulation → insurance law\", that there is still no screen by condition even after SafeKorea, and the 10-day deadline and the extension provision",
+     "After: added benefit take-up research (Christensen 2020, Duffy & Shaefer 2022, Linos 2022) to the paragraph on administrative burden (learning, compliance and psychological costs)",
+     "After: states clearly that \"AidPage takes on only the learning cost for you, it cannot do the paperwork or the site survey for you, and the effect is unverified\", and adds a \"Credits\" list"
+    ],
+    "where": "The 4 \"Why it was made\" paragraphs and the \"Credits\" list in the About (\"Method & limits\") tab"
+   }
   },
   {
    "date": "2026-09-08",
@@ -1568,7 +2192,22 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "Prevented weather warnings from dropping out",
+    "items": [
+     "Even if collection fails briefly, the last weather warning information is no longer erased.",
+     "Even when emergency room (ER) data collection slows down, the part gathered so far is applied."
+    ],
+    "why": "The automatic collection on GitHub always failed because of an access restriction and overwrote the valid weather warnings uploaded by the home PC with \"error\" (confirmed September 8). ER data missed its collection time slot for 6 days and stayed stuck at the September 2 values. When the portal did not respond, the whole run sometimes hit the 15-minute limit and ended without saving (7 times from September 3 to 8).",
+    "how": [
+     "Before: when collection failed, the last weather warning turned into \"error\" and disappeared → After: a failed item keeps its last valid value",
+     "Before: ER data was collected only at set times and was not updated for 6 days → After: collected in any run once 7 hours have passed since the last update",
+     "Before: the 250 ERs were queried one by one in order, and a timeout cancelled everything → After: 6 at a time in parallel, the ERs received within a 300-second budget are applied, and those not received keep their previous values (retried 1 hour later)",
+     "After: if the same service times out 3 times in a row, it is skipped for that run, which keeps the other data from going unsaved as well"
+    ],
+    "where": "The effect shows in the weather warning banner and weather card in the \"My area\" panel and in the update time of the \"ERs accepting patients now\" box (no change to on-screen wording)"
+   }
   },
   {
    "date": "2026-09-07",
@@ -1609,7 +2248,20 @@
      }
     ]
    },
-   "project": "atlas"
+   "project": "atlas",
+   "en": {
+    "title": "Released the Atlas (the predecessor of AidPage Atlas) · type v1.4",
+    "items": [
+     "Released the Atlas of 255 district cards (dex.html), in book form with search and province, type and institution filters.",
+     "Type v1.4: removed the \"Calm\" (평온) type and replaced it with \"Near\" (근접) and \"Faint\" (희미)."
+    ],
+    "why": "There was no Atlas for browsing district types one card at a time, and you had to open a collapsed explanation to learn what the \"Local risk\" (우리 동네 위험) colors measure. There were reports that on Galaxy tablets and other devices the bottom sheet bounced back when released and \"comes back up even after I pull it down\". There was also concern that the \"Calm\" type would be read as \"safe\".",
+    "how": [
+     "After: released the Atlas of 255 district cards (dex.html), in book form (province cover plus single-card spread, bars for 12 indicators, ordinance markers), with search and province, type and institution filters, a map mode, and name order only (no ranking)",
+     "Before: \"Calm\" when there was no hazard type → After: \"Near\" if the nearest hazard is at least 50% of the criterion, \"Faint\" if below it (no record ≠ safe). The 48 former \"Calm\" districts → \"Mountain-near\" (산근접) 32, \"Water-near\" (물근접) 9, and others."
+    ],
+    "where": "The Atlas (dex.html), the \"Local risk\" tab panel and the map legend, the mobile bottom sheet handle, the type chips in the area drawer, the to-do list"
+   }
   },
   {
    "date": "2026-09-07",
@@ -1676,7 +2328,25 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "Bottom sheet stabilization · risk grid explanation · report location protection",
+    "items": [
+     "Local risk (우리 동네 위험): the indicator definition, source and how to read the colors are shown directly, without collapsing.",
+     "The mobile bottom sheet stays at the height where you let go, and opens and closes with the handle button.",
+     "Opening a shared link or restoring the home view no longer raises a sheet that you lowered.",
+     "Resident report coordinates are rounded to the nearest 100 m so that the location is less exposed."
+    ],
+    "why": "There was no Atlas for browsing district types one card at a time, and you had to open a collapsed explanation to learn what the \"Local risk\" colors measure. There were reports that on Galaxy tablets and other devices the bottom sheet bounced back when released and \"comes back up even after I pull it down\". There was also concern that the \"Calm\" (평온) type would be read as \"safe\".",
+    "how": [
+     "Before: the grid color explanation was collapsed → After: the indicator definition, source, \"Darker = …\" and a 5-step color scale are shown directly. The note also now reads \"5 steps = this district's cells split into 5 equal groups, darkest step = top 20% within this area\".",
+     "Before: the bottom sheet snapped only to 3 positions (collapsed, half, full) → After: it stays at the height where you let go, opens and closes with the ⌄ button next to the handle, and +/-, 3D and the legend follow the sheet",
+     "Before: dragging down from the card area bounced back, and opening a shared link or restoring the home view raised a lowered sheet again → After: both fixed (it comes up only when the user taps a tab or the map)",
+     "Before: resident report locations were raw GPS → After: rounded to the nearest 100 m so that the location is less exposed",
+     "After: each item in the to-do list has one line on \"why this guidance appears\" (weather warning zone, flood history in my neighborhood, settings, situation, season, standing)"
+    ],
+    "where": "The Atlas (dex.html), the \"Local risk\" tab panel and the map legend, the mobile bottom sheet handle, the type chips in the area drawer, the to-do list"
+   }
   },
   {
    "date": "2026-09-06",
@@ -1706,7 +2376,20 @@
      }
     ]
    },
-   "project": "atlas"
+   "project": "atlas",
+   "en": {
+    "title": "Area type v1.3: 2 slots (natural × social) · \"Features\" group",
+    "items": [
+     "Area type v1.3 has 2 slots, natural × social (traffic), and a \"Features\" (특징) group."
+    ],
+    "why": "The area type had only one slot, for natural hazards, so social hazards such as traffic and features such as island or border area were mixed together, and there was nowhere to see which disaster ordinances a local government has in place. There was also a problem where the JSON broke when a cutoff value was empty.",
+    "how": [
+     "Before: 1 type slot → After: 2 slots, natural × social (social = traffic accident deaths and serious injuries, top 25% within the same administrative category of gun, si or gu, Korea Road Traffic Authority 2025), plus a \"Features\" group (island, border area, plain, etc.)",
+     "After: basis rows in the area drawer show \"≥ ○ (top 25% within the same gun, si or gu category)\", and when no social hazard qualifies, \"Social hazards (traffic, fire) are not in the top 25% within the same administrative category\"",
+     "Per the commit description: fixed a problem where the data file broke when a cutoff value was empty, and added a document re-examining the prior-research appendix."
+    ],
+    "where": "The \"About this area\" tab of the area drawer in \"My area\": type chips, \"Why this type\" (왜 이 타입인가) basis rows, the new \"Institutions\" block"
+   }
   },
   {
    "date": "2026-09-06",
@@ -1746,7 +2429,19 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "\"Institutions\" block in the area drawer",
+    "items": [
+     "The area drawer now shows the number of disaster and safety local ordinances and rules, and whether the area has ordinances on storm and flood insurance premium support, heat waves and cold waves."
+    ],
+    "why": "The area type had only one slot, for natural hazards, so social hazards such as traffic and features such as island or border area were mixed together, and there was nowhere to see which disaster ordinances a local government has in place. There was also a problem where the JSON broke when a cutoff value was empty.",
+    "how": [
+     "After: an \"Institutions\" block in the area drawer, with the number of local ordinances and rules (○ ordinances, including rules) and whether the area has ordinances on storm and flood insurance premium support, relief and recovery, heat waves and cold waves, and a basic ordinance, each shown as \"yes · in force ○\" or \"not confirmed\" (확인 안 됨)",
+     "After: the block note states \"Present or absent means whether an institution exists, not doing well or badly\" (no ranking), and a non-autonomous district (gu) is shown as \"city-level (shared by its gu)\""
+    ],
+    "where": "The \"About this area\" tab of the area drawer in \"My area\": type chips, \"Why this type\" (왜 이 타입인가) basis rows, the new \"Institutions\" block"
+   }
   },
   {
    "date": "2026-09-05",
@@ -1803,7 +2498,21 @@
      }
     ]
    },
-   "project": "atlas"
+   "project": "atlas",
+   "en": {
+    "title": "Type inputs added: 7 hazard-improvement zone categories · 3 vulnerable groups · traffic",
+    "items": [
+     "Added the 7 categories of hazard-improvement zones and vulnerability data on foreign residents, people with disabilities and basic livelihood recipients to the basis in the area drawer.",
+     "Prepared district traffic accident data as a social hazard indicator."
+    ],
+    "why": "On phones, even when you dragged the panel sheet down, address-bar hiding and pull-to-refresh intercepted the gesture and the sheet bounced back into place (5th fix). Inputs for the area type rules (7 categories of hazard-improvement zones, vulnerable people, traffic accidents) were gathered as well.",
+    "how": [
+     "Added items for the density of collapse, tidal-wave and chronic-drought hazard-improvement zones and for the shares of foreign residents, registered persons with disabilities and basic livelihood recipients to the basis rows of the \"About this area\" drawer.",
+     "Prepared district traffic accident data (deaths plus serious injuries per 100,000 people) as a \"social hazard\" indicator (per the commit description, not yet connected to the screen).",
+     "The area type data itself stays at v1.1 (kept until the rules are decided), per the commit description."
+    ],
+    "where": "When dragging down the bottom sheet on a phone, and in the \"Why this type\" (왜 이 타입인가) basis list of the \"About this area\" drawer"
+   }
   },
   {
    "date": "2026-09-05",
@@ -1834,7 +2543,20 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "Fixed the sheet bouncing back on phones",
+    "items": [
+     "Reworked once more the problem of the sheet bouncing back on phones (thresholds and handle size)."
+    ],
+    "why": "On phones, even when you dragged the panel sheet down, address-bar hiding and pull-to-refresh intercepted the gesture and the sheet bounced back into place (5th fix). Inputs for the area type rules (7 categories of hazard-improvement zones, vulnerable people, traffic accidents) were gathered as well.",
+    "how": [
+     "Before: sheet handle height 22px → After: enlarged to 30px so that a finger can grab it more easily",
+     "Before: when the gesture was interrupted, the sheet went back to the nearest position → After: even when interrupted, it settles one step in the direction of the drag (thresholds 48/72px)",
+     "Before: pull-to-refresh and screen bounce intercepted the sheet drag → After: that behavior is turned off for the whole page"
+    ],
+    "where": "When dragging down the bottom sheet on a phone, and in the \"Why this type\" (왜 이 타입인가) basis list of the \"About this area\" drawer"
+   }
   },
   {
    "date": "2026-09-04",
@@ -1868,7 +2590,19 @@
      }
     ]
    },
-   "project": "atlas"
+   "project": "atlas",
+   "en": {
+    "title": "First release of area types (inside the main site's drawer): rules v1.1",
+    "items": [
+     "Shows a summary row of area type chips and the \"Why this type\" (왜 이 타입인가) basis (value versus cutoff)."
+    ],
+    "why": "Even after choosing an area, you could not see \"what kind of place this area is\" (vulnerable people, disaster history, facilities, matching support) in one place. To attach a type, we had to show \"Why this type\" in numbers. The 3D map looked broken as a flat plane when zoomed far out, and there was also an East Sea labeling error.",
+    "how": [
+     "Drawer contents: 2 type chips, parent category and weather warning tag, plus vulnerable people (quartile band), disaster history, facility totals and 3 items of \"Support matching this area\".",
+     "\"Why this type\": one line for each type that applies, \"value ≥ criterion for the top 25% of districts nationwide\", and borderline cases (±5%) are marked \"may change at the next update\"."
+    ],
+    "where": "After choosing a district or neighborhood, the summary row at the top of the panel and the \"About this area\" button (a sheet tab on phones), the map 3D mode and the Local risk (우리 동네 위험) card"
+   }
   },
   {
    "date": "2026-09-04",
@@ -1936,7 +2670,25 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "\"About this area\" drawer · globe · East Sea labeling",
+    "items": [
+     "Tapping an area opens the \"About this area\" drawer on the right (on mobile, two tabs inside the sheet).",
+     "When zoomed far out, the map appears as a globe even in 3D mode.",
+     "On desktop, the map tilts automatically according to zoom.",
+     "Fixed the East Sea labeling error and the legibility of sea names."
+    ],
+    "why": "Even after choosing an area, you could not see \"what kind of place this area is\" (vulnerable people, disaster history, facilities, matching support) in one place. To attach a type, we had to show \"Why this type\" (왜 이 타입인가) in numbers. The 3D map looked broken as a flat plane when zoomed far out, and there was also an East Sea labeling error.",
+    "how": [
+     "Before: area information was scattered across the \"Area info\" rows of the panel → After: on desktop, the \"About this area\" drawer on the right, and on phones, two tabs inside the sheet, \"Now here\" / \"About this area\"",
+     "The top of the panel has a type chip summary row plus an \"About this area\" button (desktop), hidden in the evacuation, injury and just-after-damage situations.",
+     "Before: in 3D mode, zooming far out made the flat map look broken → After: a globe up to zoom 4, and terrain is kept when you come closer",
+     "Before: in English mode, every place name containing \"Japan\" was changed to East Sea → After: only the \"Sea of Japan\" and \"일본해\" (Sea of Japan in Korean) labels are changed to East Sea, and sea names are in blue text with a white outline",
+     "Before: the grid legend said \"Showing only items with values\" → After: states \"relative 5 classes within district\", and adds an expandable \"How these figures were made · limits\" (이 수치는 어떻게 만들었나·한계) section"
+    ],
+    "where": "After choosing a district or neighborhood, the summary row at the top of the panel and the \"About this area\" button (a sheet tab on phones), the map 3D mode and the Local risk (우리 동네 위험) card"
+   }
   },
   {
    "date": "2026-09-03",
@@ -1996,7 +2748,27 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "English reference translations for welfare services",
+    "items": [
+     "Added English reference translations to the welfare services list.",
+     "Reflected the area's population characteristics and added a sense of depth to the panel.",
+     "The first screen on phones (welcome sheet) now folds down.",
+     "Started collecting disaster context statistics by province (statistical yearbook)."
+    ],
+    "why": "The welfare services list appeared only in Korean even in English mode, and the results were the same even for areas with many older residents and one-person households. On phones, after the first screen (welcome sheet) was closed, the home sheet kept taking up the screen.",
+    "how": [
+     "Before: welfare service names and summaries were in Korean in English mode → After: reference translations for 206 items (including 22 ministry names), with \"unofficial translation\" stated on the source line and items without one kept in Korean",
+     "Added an \"About this area\" line to the welfare block of the results: \"○○-gu: aged 65+ n% · one-person households n% · one-person households aged 65+ n%\".",
+     "For areas in the national top 25% for share of seniors, and for county (gun) areas, services for seniors, care, farming and fishing, and islands are shown separately as a \"Matching this area's profile\" group.",
+     "Before: when opened from a shared link (l=en), rule labels and documents stayed in Korean → After: everything switches to English through the same path as the language button",
+     "Added a double shadow (near and far) and a ground shade to the panel for a sense of depth, as if it floats above the map.",
+     "Before: on phones the home sheet stayed as it was even after the welcome sheet was closed → After: dragging down or tapping \"Just show me the map\" folds the home sheet away at the bottom",
+     "The \"Who lives in this area\" (이 지역은 누가 사나) population card was added and then reverted the same day (to be moved to the drawer), per the commit log."
+    ],
+    "where": "The \"Related welfare services\" block at the bottom of the Find support results, and the first-screen sheet on phones"
+   }
   },
   {
    "date": "2026-09-02",
@@ -2030,7 +2802,18 @@
      }
     ]
    },
-   "project": "sim"
+   "project": "sim",
+   "en": {
+    "title": "AidPage Simulator stage 1: route risk on the grid",
+    "items": [
+     "Opened stage 1 of the grid route risk simulator as a separate page."
+    ],
+    "why": "It was made to test whether \"Does the way to a nearby shelter pass through a place that flooded in the past?\" can be shown directly. It was opened as a separate page, apart from the main site.",
+    "how": [
+     "\"Route risk simulator\" (가는 길 위험 시뮬레이터) stage 1: mark a start and a destination and it compares the \"Shortest route\" (가장 짧은 길) with the \"Route avoiding known hazards\" (알려진 위험을 피하는 길), with a fixed \"Not a safety verdict\" (안전 판정 아님) warning."
+    ],
+    "where": "sim.html (separate page)"
+   }
   },
   {
    "date": "2026-09-02",
@@ -2099,7 +2882,27 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "KakaoTalk channel · 3D buildings · new icon",
+    "items": [
+     "Connected with the KakaoTalk channel chatbot by deep link.",
+     "Buildings appear in three dimensions in 3D mode.",
+     "Faster startup: the map and the data now load at the same time.",
+     "Changed the brand icon to an N shield (favicon, home screen, share image).",
+     "Click demand for the insurance and welfare links is now counted anonymously."
+    ],
+    "why": "The cause of the reports that \"loading is sluggish\" was not the amount of data but the order, in which the map started only after waiting for all 3MB of data. There was no channel for asking in words (KakaoTalk) and no tool for weighing route risk.",
+    "how": [
+     "Before: the map started only after receiving all of the data, weather, weather warnings and emergency room (ER) data → After: the map and the data load at the same time, and real-time information is shown as it arrives",
+     "Added an \"Ask on KakaoTalk\" card: once you add the channel you can ask in words, such as \"Gwanak-gu weather warnings\" or \"shelters\", and conversations are not stored.",
+     "In the map's 3D mode, buildings stand in three dimensions (8 m where no height is recorded), with an effect of growing from zoom 14 to 14.7.",
+     "Before: a text link on the insurance card → After: a \"How to enroll (premiums 55–100% subsidized)\" button",
+     "Before: an icon with a blue circle and a gold dot → After: a single-color N shield icon (favicon, home screen, share preview image)",
+     "Clicks on the insurance and Bokjiro links are counted anonymously (which area or input is not sent), per the commit description."
+    ],
+    "where": "First-visit loading, the KakaoTalk, simulator and insurance cards in the My area tab, the map 3D button, the browser tab icon"
+   }
   },
   {
    "date": "2026-09-01",
@@ -2203,7 +3006,29 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "Facility heatmap · welfare services incorporated",
+    "items": [
+     "Facility display has 3 modes: icons / layered heatmap / count by area.",
+     "Incorporated welfare services into the results and reworked the guidance for foreign nationals.",
+     "Connected precipitation and advance notice indicators and the landslide forecast.",
+     "Changed the first screen, \"What’s your situation right now?\", into a sheet that can be closed by dragging it down.",
+     "Fixed a problem on phones where the sheet did not stay put when lowered, and fixed cut-off header text.",
+     "3D column display for the grid, and preparation for river water level display."
+    ],
+    "why": "Facility icons alone did not show \"where they are concentrated\", and welfare services, landslide forecasts and rainfall amounts were missing from the results. There were three reports on phones that \"the sheet won't go down\", and what was actually wrong was that the welcome overlay on the first screen did not support dragging.",
+    "how": [
+     "Facility display has 3 modes: 📍 icons / 🌡 layered heatmap (4 levels: sparse, moderate, high, dense) / count by area (the actual \"1–452 places\" range for each district and neighborhood).",
+     "A \"Related welfare services\" block at the bottom of the results (disaster, emergency and crisis plus household-condition matching, Bokjiro links, \"Show all n related services\").",
+     "Before: the guidance for foreign nationals said \"The results below are for Korean nationals\" → After: \"Disaster relief payments and the relief fund also cover foreign nationals (except those staying illegally)\", and guidance on the emergency welfare special provision for natural disasters was added",
+     "The weather warning card shows \"Advance notice\", \"Rain now n㎜/h · n㎜ today\" appears when it rains, and Korea Forest Service landslide advisories and warnings are reflected automatically in the \"Today\" to-do list.",
+     "Before: dragging down the first screen, \"What’s your situation right now?\", did nothing → After: it follows the finger and closes at 110px or more, and tapping the background also closes it",
+     "Before: on phones the sheet bounced back or stopped at the drag height even when lowered → After: browser scroll interference is blocked from the first touch, so the sheet stays put",
+     "Before: at the end of the tab row \"Find support\" was cut off to \"지원 ㅊ\" (the Korean label cut mid-word) → After: an edge fade shows that there is more, and the active tab scrolls automatically"
+    ],
+    "where": "The display mode toggle on the facility pills over the map and the legend, the bottom of the Find support results, the My area weather and weather warning cards, the first screen and bottom sheet on phones"
+   }
   },
   {
    "date": "2026-08-31",
@@ -2310,7 +3135,29 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "One question on first visit and 3D terrain",
+    "items": [
+     "Reduced the first visit to a single question (situation → \"Where are you?\") so that it is not overwhelming.",
+     "The results now include links to where documents are issued.",
+     "Turned on 3D terrain (hillshade, 55° tilt) by default.",
+     "A focus effect in which the selected district or neighborhood rises like a stage and the area outside fades.",
+     "Live emergency room (ER) information is now fetched through a relay server.",
+     "Fixed the mobile language menu not opening and broken badge numbers."
+    ],
+    "why": "Real-user feedback was that \"it is overwhelming at first\" (the map, search and 8 cards all at once). It was reported again 4 times in a row that 3D terrain made no visible difference even when turned on, and the language menu did not open on phones.",
+    "how": [
+     "Before: the map, search and 8 cards on the first screen → After: only \"What’s your situation right now?\" (4 groups: damage, danger, preparation, on behalf of someone) → \"Where are you?\" (GPS, neighborhood name, map)",
+     "The list of documents to prepare has \"File at SafeKorea\" and \"Issue at Gov24\" links (only the confirmed ones).",
+     "Before: 3D terrain off by default, flat view → After: hillshade plus a 55° tilt is on by default, turning it off is remembered, and mountain-range texture is visible even at wide zoom",
+     "A focus effect in which the selected district or neighborhood rises like a stage and the area outside fades. Facility icons are shown only inside the selected area.",
+     "The ER card refreshes every 2 minutes through the relay server (after the key is registered). If that fails, it quietly falls back to the copy collected 3 times a day.",
+     "Before: on phones the language menu was cut off by the header and did not open → After: it opens. Also fixed the numbers on facility cluster badges slipping outside the circle in the 3D tilted view.",
+     "Added a language switch inside the first-screen overlay (the header was covered, so foreign users could not switch to English)."
+    ],
+    "where": "First-visit screen, the 3D button at the bottom right of the map, the map effect when an area is selected, the ER card on the \"My area\" tab"
+   }
   },
   {
    "date": "2026-08-30",
@@ -2353,7 +3200,21 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "Fixed the mobile language menu",
+    "items": [
+     "Fixed the language dropdown being cut off by the header on mobile.",
+     "The welfare service list collection now runs first every day."
+    ],
+    "why": "The phone header clips overflowing content, so the language dropdown opened out of sight below the header and could not be tapped. The welfare list collection could not run at all when the law collection stopped.",
+    "how": [
+     "Before: on phones the \"🌐 Language\" menu was hidden under the 52px header and did not respond when pressed → After: it opens in a fixed position right below the header, and the button is larger",
+     "The welfare service list collection now runs before the law collection and independently of it, so if one stops the other still proceeds. Per the commit description.",
+     "If the welfare collection key is rejected, it retries with the account-wide key and records which key worked (the key value is not recorded). Per the commit description."
+    ],
+    "where": "When you tap the \"🌐 Language\" button at the top right of the phone screen"
+   }
   },
   {
    "date": "2026-08-29",
@@ -2428,7 +3289,27 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "Web push alerts and corrected legal citations",
+    "items": [
+     "You can now turn on web push alerts for weather warnings (checked every 10 minutes).",
+     "\"One line for today\" now advances automatically and pauses during read aloud.",
+     "Corrected 2 laws that had been attached by mistake. Amendment marks and the \"목\" (item) level are now preserved.",
+     "Started collecting the list of central government welfare services."
+    ],
+    "why": "Even when a weather warning was issued, you could only find out by opening the site. A check against the original legal texts found 2 articles wrongly attached as the legal basis for reductions, and amendment marks had been erased and the original text at the \"목\" (item) level was missing.",
+    "how": [
+     "A \"Disaster alerts\" toggle in the settings drawer: \"Notify me when a warning or emergency alert hits my area\" (an area must be selected, no personal data). When turned on, it shows \"Alerts on for ○○\".",
+     "While a warning (heavy rain, typhoon, heavy snow) is in effect, the collection interval is automatically shortened from 30 minutes to 10 minutes.",
+     "Before: \"One line for today\" was fixed → After: it advances automatically every 9 seconds (14 seconds in large text), pauses on mouse hover, while reading and when the arrows are used, and has a progress bar at the bottom",
+     "Before: the legal basis for the telecom bill reduction and the small business reduction was Article 28 of the Telecommunications Business Act (전기통신사업법) and Article 66 of the Small and Medium Enterprises Promotion Act (중소기업진흥법) → After: corrected to Article 12(2) of the natural disaster regulation (자연재난 규정)",
+     "Before: the \"<개정 2014.8.12>\" mark (amended August 12, 2014) in an article was erased and the original text of \"목\" (item) units was missing (Article 4, 239 characters) → After: amendment marks are preserved and items are included (1,261 characters)",
+     "For the 4 items not linked to a law (local ordinances, internal regulations), the screen shows the reason \"why it was not linked\".",
+     "Started collecting the list of central government welfare services (connecting it to the screen is the next task). Per the commit description."
+    ],
+    "where": "The \"Disaster alerts\" toggle in the settings drawer, \"One line for today\" on the first screen, \"View legal basis\" in the Find support results"
+   }
   },
   {
    "date": "2026-08-28",
@@ -2497,7 +3378,26 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "Linked legal articles and \"Local risk\"",
+    "items": [
+     "Linked the original text of legal articles and English law names to 40 support rules.",
+     "Attached Article 7 of the regulation on managing and operating relief funds (의연금 관리·운영 규정) to rules as their legal basis.",
+     "Renamed the grid section to \"Local risk\" (우리 동네 위험), and it is now expanded by default.",
+     "The emergency alert timeline can now be collapsed."
+    ],
+    "why": "The \"Basis\" next to a support amount had only the name of the law, and the original text could not be viewed. The grid section still had the name \"Grid analysis (pilot)\" (\"격자 분석 (시범)\") and a notice about Gwanak-gu, Seoul, and emergency alerts piled up in a long list.",
+    "how": [
+     "Before: for the legal basis article, a notice \"Shown after the law API is connected\" → After: for 40 rules, the original text of articles and annexed tables from 20 laws expands inside the results",
+     "Linked the original text of \"Article 7 of the regulation on managing and operating relief funds\" (의연금품 관리·운영 규정 제7조) to the 7 relief fund rules, and confirmed that all 7 amounts match the current May 27, 2026 version.",
+     "New rule: a relief fund of KRW 2 million for business damage in farming, fishing, forestry or salt production (Article 7(2), subparagraph 3).",
+     "Before: the tab and section name was \"Grid analysis (pilot)\", with \"Opening in stages, starting with the pilot area (Gwanak-gu, Seoul)\" → After: \"Local risk\", \"Available in districts nationwide\", expanded by default",
+     "Before: all emergency alerts were listed → After: the top 3, plus a collapsed \"Show n earlier alerts\" (up to 30)",
+     "English mode: reference English translations of law names, \"제N조\" → \"Art. N\", \"별표N\" → \"Annex N\", and an \"Original text in Korean\" notice."
+    ],
+    "where": "\"View legal basis\" under each item in the Find support results, the \"Local risk\" card and the emergency alerts card on the \"My area\" tab"
+   }
   },
   {
    "date": "2026-08-27",
@@ -2660,7 +3560,29 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "Nationwide grid completed and facility clusters",
+    "items": [
+     "Expanded the \"Local risk\" (우리 동네 위험) grid to 256 districts nationwide (220,000 cells).",
+     "Facility markers are now emoji icons. When they overlap they form a cluster badge that spreads out on hover.",
+     "Fixed district and neighborhood names disappearing outside the Seoul area.",
+     "You can tap a row in the legend to turn the weather and risk grid on and off.",
+     "The weather warning banner on the map can be turned off. Fixed marine weather warnings being wrongly attached to land.",
+     "Added the status of natural disaster hazard-improvement zones (3,330 nationwide) to the preparation card."
+    ],
+    "why": "The \"Local risk\" grid existed only for Seoul, district and neighborhood names disappeared from the map outside the Seoul area, and facility markers overlapped and were hard to read. It was also pointed out that the weather warning banner and the grid covered the map.",
+    "how": [
+     "Before: the grid covered 25 districts of Seoul → After: 223,855 cells in 256 districts nationwide (flood history in 10,350 cells, landslides in 5,274 cells, walk to a shelter)",
+     "Before: all district names were gone in 7 provinces outside the Seoul area, and neighborhood names were missing in 173 of 256 districts → After: labels appear from a wider zoom level",
+     "Before: facilities were dot markers → After: emoji icons in a white circle with a ring in the facility color, a count badge when they overlap, a horizontal spread on hover and details when each one is tapped",
+     "Under \"Map display\" in the settings drawer, the toggles \"Show warning banner on the map\" and \"Overlay the risk grid on the map\", plus an × to close the banner (even when turned off, it remains in the panel card).",
+     "Tapping a legend row turns the weather and risk grid on and off (\"Tap to hide from the map\"). A row that is off stays in gray so that it can be turned on again.",
+     "Before: weather warnings for the open sea were attached to land, and the heat wave effect was orange horizontal lines → After: marine weather warnings are separated, and the heat wave effect is soft masses of heat",
+     "The preparation card shows \"n hazard-improvement zones designated, including m flood-risk zones\" (3,330 nationwide). Fixed a bug where the grid was not colored at all because flood history values were clustered at 0."
+    ],
+    "where": "District and neighborhood labels and facility markers on the map, the legend at the bottom left, \"Map display\" in the settings drawer, the \"Local risk\" card"
+   }
   },
   {
    "date": "2026-08-26",
@@ -2793,7 +3715,29 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "Renamed to AidPage, with guidance for foreign residents",
+    "items": [
+     "Changed the name from SafePic to AidPage (your saved area stays as it is).",
+     "Guidance for foreign residents: relief regardless of nationality, checking residence status, 1345/1577-1366.",
+     "Language selection is now a dropdown menu.",
+     "In English mode, 3,830 province, district and neighborhood names are written in Roman letters.",
+     "Expanded the local grid to all 25 districts of Seoul (reflecting the major flood of 2022).",
+     "A preview image when sharing, a legend that can be moved by dragging, and military facility place names hidden."
+    ],
+    "why": "The name SafePic read like a \"photo\" app, place names stayed in Korean script in English mode, and there was no guidance for foreign residents on \"to what extent they can receive support\". Grid data existed for only one place, Gwanak-gu.",
+    "how": [
+     "Before: SafePic → After: AidPage (48 instances of the name and URLs, your saved area is kept as it is)",
+     "Before: place names in English mode were in Korean script → After: 3,830 province, district and neighborhood names in Roman letters (panel, search, map labels, comparison table)",
+     "Added \"I am a foreign resident\" to question 4 of Find support. The results then show \"Available regardless of nationality: shelters, meals, 119, psychological support\" and \"Multilingual help 1345 · 1577-1366\".",
+     "Before: an \"EN\" toggle button in the header → After: a \"🌐 언어\" dropdown (\"🌐 Language\" in English), with ✓ in the menu marking the current language",
+     "Before: the \"Area comparison\" (동네 비교) tab (which place is more dangerous) → After: \"Local preparation\" (우리 동네 대비) and \"Local area at a glance\" (우리 동네 한눈에): flood history, slope, walk to a shelter, plus preparation actions",
+     "Before: the grid covered only Gwanak-gu → After: 9,736 cells in 25 districts of Seoul (flood history in 4,156 cells, reflecting the major flood of 2022)",
+     "A preview image when sharing. The legend can be dragged to move it and double-tapped to return it to its original position. Military facility place names are hidden on the map. A 24-hour emergency alert timeline was implemented in advance."
+    ],
+    "where": "The header logo and the \"🌐 Language\" button, the map and search in English mode, question 4 and the results of Find support, the \"Local preparation\" tab"
+   }
   },
   {
    "date": "2026-08-25",
@@ -2843,7 +3787,23 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "24-hour timeline and expandable legal articles",
+    "items": [
+     "Added a 24-hour weather warning timeline and weather warning effects.",
+     "You can expand legal articles in the results.",
+     "Resident reports are cached for 60 seconds to reduce server load."
+    ],
+    "why": "Weather warnings showed only what applied \"now\", so there was no way to see how things would develop, and tapping the basis next to an amount showed no original text. Resident reports and emergency room (ER) lookups hit the server too hard.",
+    "how": [
+     "Added to the weather card a weather warning timeline by time slot for \"Next 24 hours\" and \"Tomorrow\", and weather warning effects.",
+     "Added a collapsed \"View legal basis\" to each result item (the law API is not connected yet, so for the original text there is a notice, \"For now, check the source link above\").",
+     "Before: the \"Area comparison\" (동네 비교) guide text was \"Compare neighborhoods within the same district\" → After: \"Pick two neighborhoods to see in a sentence which one is safer\", plus a \"Details in numbers\" (숫자로 자세히) table",
+     "Resident reports are not reloaded for 60 seconds, and ER lookups are grouped into 1 per time slot to stay stable within the daily limit. Per the commit description."
+    ],
+    "where": "The weather and weather warnings cards on the \"My area\" tab, the basis line in the Find support results, the \"Area comparison\" tab"
+   }
   },
   {
    "date": "2026-08-24",
@@ -2941,7 +3901,29 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "Live data went online",
+    "items": [
+     "The \"ERs accepting patients now\" card (available beds, CT/MRI, phone).",
+     "Current weather by province (temperature, feels-like temperature, humidity, wind) and earthquake notices from the last 24 hours.",
+     "Typhoon tracks and radii are drawn on the map, and wind arrows flow.",
+     "You can choose temperature, humidity, precipitation or fine dust as the map color fill.",
+     "A situation chip bar that changes the situation in one step, and a \"Past disaster, looking into it now\" (예전 재난, 이제 알아봐요) card.",
+     "Unified heading typefaces to Gyeonggi Title (경기천년제목) and reduced the font file size."
+    ],
+    "why": "Weather, weather warnings and emergency room (ER) information were only a frame with no real data. To change the situation you had to go back to the wizard, and there was nothing to show people whose deadline had passed. Heading typefaces were inconsistent.",
+    "how": [
+     "The \"ERs accepting patients now\" card: available beds, ICU, CT/MRI, phone. If there is none, \"Call 119 to be routed to a nearby one\". If the information is more than 10 hours old, a ⚠ mark is shown.",
+     "Current weather by province (temperature, feels-like temperature, humidity, wind, \"○○ station\") and domestic M3+ earthquake notices from the last 24 hours are reflected in the weather warnings card and the to-do items.",
+     "The analyzed and forecast typhoon track and radius are drawn on the map as lines and points, and wind arrows flow along the wind direction (\"arrows = direction the wind blows to\").",
+     "Map color fill selection: one of temperature, feels-like temperature, humidity, wind, precipitation, PM10 or PM2.5 (the provincial representative value when there is no district value).",
+     "A \"Situation\" chip bar at the top of the \"My area\" tab. Tapping a chip changes the situation and collapses unrelated cards.",
+     "An 8th card, \"Past disaster, looking into it now\", plus 6 lines of \"What is still possible\" (아직 가능한 것) when the deadline has passed (justifying an extension, confirmation certificate, relief fund, objection, psychological support, insurance).",
+     "Headings, tabs and chips now all use the Gyeonggi Title typeface (body text uses Pretendard). Font file size went from 1.8MB to 259KB."
+    ],
+    "where": "The ER, weather and weather warnings cards and the situation chips at the top of the \"My area\" tab, the map color fill selector and the typhoon and wind layers, the situation cards on the first screen"
+   }
   },
   {
    "date": "2026-08-23",
@@ -3146,7 +4128,29 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "My location, PWA, print and read aloud",
+    "items": [
+     "Automatic neighborhood detection from my location (GPS), and nearby facilities for evacuation, shelter and help.",
+     "Home screen install and offline use (PWA), saving the deadline to a calendar, and A4 printing.",
+     "High contrast mode, read aloud, and sharing the result card as an image (KakaoTalk).",
+     "Facilities expanded to 18 types, and hazard points: 559 road underpasses, steep slopes and wildfire history.",
+     "English completed (rules, procedures, method, limits), and a language switch in the header.",
+     "\"Today\" to-dos in 3 lines, a checklist of documents to prepare, \"One line for today\" and \"Resident reports\"."
+    ],
+    "why": "You had to find your neighborhood yourself, and there was no way to pass the results on to family or to use them when the network was down. The only facilities were shelters and cooling/warming centers, and mobile feedback had piled up (controls overlapping on the map, operating the sheet).",
+    "how": [
+     "\"📍 Use my location\": detects the neighborhood automatically by GPS and shows nearby places in 3 groups (\"Evacuate\", \"Shelters\", \"Help\"), 1 place per type.",
+     "Home screen install (\"Add to home screen to keep your area info when the network is down\"), an offline badge, saving the deadline to a calendar (.ics) and A4 printing (including a nearby community center).",
+     "High contrast mode, read aloud (results and \"Today\"), \"Share as image\" (KakaoTalk), a \"Start over\" button and the 3 most recently viewed areas.",
+     "Facility types went from 9 to 18 (community centers, emergency rooms, pharmacies, fire stations, police, meal sites, water supply points, clean-air shelters, chemical-accident shelters, public health centers), plus hazard points (559 road underpasses, steep slopes, wildfire history).",
+     "English completed: all of the 51 rules, procedures, method and limits. Amounts are written in the form ₩5.5M. A language toggle at the far right of the header.",
+     "\"Today\" in 3 lines (wording for each weather warning, for example \"Heavy-rain warning: leave basements and underground parking now\"), a checklist of documents to prepare and a one-line \"Because:\".",
+     "\"One line for today\" (30 sentences, 1 per day in rotation), \"Resident reports\" (text only, deleted after 7 days) and a household profile (floor, family, car, pets → to-dos)."
+    ],
+    "where": "\"Use my location\" on the first screen and the hamburger settings drawer, the \"My area\" tab (\"Today\", \"Nearby\", reports), the Find support results (documents, print, share, read aloud)"
+   }
   },
   {
    "date": "2026-08-22",
@@ -3185,7 +4189,22 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "Find support without choosing a neighborhood",
+    "items": [
+     "You can use Find support after choosing only a district (marked \"○○-gu district value\").",
+     "Removed the text size modal on first visit and replaced it with a top-right toggle plus a hint bubble.",
+     "Area fill color is now applied only on hover or selection, and boundary lines are lighter."
+    ],
+    "why": "Find support opened only after you chose down to the neighborhood, and the text size modal got in the way on every first visit. Area fill color was always applied, which made the map look heavy.",
+    "how": [
+     "Before: \"Choose a neighborhood to continue to Find support\" → After: \"Find support right here\" (여기서 바로 지원 찾기) even with only a district chosen, and the weather card is marked \"○○-gu district value\"",
+     "Before: a \"Choose a text size\" (글씨 크기를 골라 주세요) modal on first visit → After: a \"Normal | Large text\" (가 보통|큰 글씨) toggle at the top right, plus a one-time hint bubble, \"If the text is small, make it bigger here\"",
+     "Before: province and district areas were always filled with color → After: filled only on mouse hover or selection, with lighter boundary lines"
+    ],
+    "where": "The guide text in the \"My area\" panel right after choosing a district, the text size toggle at the top right of the map, the area fill color on the map"
+   }
   },
   {
    "date": "2026-08-21",
@@ -3303,7 +4322,27 @@
      }
     ]
    },
-   "project": "aidpage"
+   "project": "aidpage",
+   "en": {
+    "title": "First release: SafePic v0.1",
+    "items": [
+     "A map that drills down from the globe to province → district → neighborhood, and situation cards.",
+     "The Find support wizard and a rule engine with 51 rules, in Korean and English.",
+     "About 170,000 shelter and cooling/warming center locations nationwide, and a flood, slope and population grid for Gwanak-gu.",
+     "Saving my area with a shortcut to it, large text mode, and Dokdo and Ulleungdo always shown.",
+     "A mobile bottom sheet and touch optimization."
+    ],
+    "why": "The 38 kinds of disaster support are scattered across laws, enforcement decrees, public notices and each agency's guidance, so there was no public-sector page where you could see them in one place for your own conditions. This is the first public version.",
+    "how": [
+     "A map that drills down from the globe to province → district → neighborhood, and situation cards. Selecting an area shows weather, fine dust and weather warnings (including the East Sea label).",
+     "The Find support wizard plus a rule engine with 51 rules (cash, indirect support, insurance, heat and cold waves, relief fund), in Korean and English.",
+     "About 170,000 shelter and cooling/warming center locations nationwide (civil-defense, cooling, warming, earthquake, temporary housing), and the 3 nearest facilities with \"n min walk\".",
+     "Gwanak-gu H3 grid: flood-trace maps for 2010 to 2025, slope, elevation and elderly single-person households, with attribute selection, a quantile legend and cell popups.",
+     "\"☆ Save as my area\", \"Go to my saved area\", \"Reset selection\" and large text mode (chosen on first visit, plus a top-right toggle).",
+     "Dokdo and Ulleungdo always shown (Liancourt → Dokdo), sidebar width adjustable by dragging, and a mobile bottom sheet (collapsed/half/full) with touch optimization."
+    ],
+    "where": "The whole site: the globe on the first screen, the \"Find support\" and \"My area\" cards in the left panel (bottom on phones), the controls at the top right of the map"
+   }
   }
  ],
  "projects": [
@@ -3312,21 +4351,58 @@
    "name": "AidPage",
    "desc": "재난 지원제도 안내 — 내 상황에 맞는 지원을 한 장으로",
    "url": "https://5-jihwan.github.io/aidpage/",
-   "color": "#1a5fc4"
+   "color": "#1a5fc4",
+   "desc_en": "Guide to disaster support programs: the support that fits your situation, on one page"
   },
   {
    "id": "atlas",
    "name": "AidPage Atlas",
    "desc": "시군구 256곳의 재난 프로파일 도감 — 순위 없는 설명형 분류",
    "url": "https://5-jihwan.github.io/aidpage-atlas/",
-   "color": "#9a7328"
+   "color": "#9a7328",
+   "desc_en": "Disaster profiles of 256 districts: a descriptive classification without rankings"
   },
   {
    "id": "sim",
    "name": "AidPage Simulator",
    "desc": "대피 접근 계산 — 걸어서 지정 시설에 닿는가(연구 트랙, 결과는 Atlas·문장 카드)",
    "url": "https://5-jihwan.github.io/aidpage-atlas/",
-   "color": "#0f8a8a"
+   "color": "#0f8a8a",
+   "desc_en": "Evacuation access calculation: can residents reach a designated facility on foot? (research track, results appear in the Atlas and sentence cards)"
   }
- ]
+ ],
+ "tags_en": {
+  "지원 찾기": "Find support",
+  "다국어": "Languages",
+  "근거": "Legal basis",
+  "수정": "Fixes",
+  "날씨·특보": "Weather & warnings",
+  "특보": "Warnings",
+  "대피": "Evacuation",
+  "버그 수정": "Bug fix",
+  "문구": "Wording",
+  "사용성": "Usability",
+  "모바일": "Mobile",
+  "대피 접근": "Evacuation access",
+  "PWA·오프라인": "PWA & offline",
+  "결정": "Decisions",
+  "정리": "Cleanup",
+  "보안": "Security",
+  "계산": "Calculation",
+  "공개": "Release",
+  "표기": "Labeling",
+  "데이터": "Data",
+  "대피소": "Shelters",
+  "동네 살피기": "Area check",
+  "문서": "Docs",
+  "연구": "Research",
+  "접근성": "Accessibility",
+  "경로": "Routes",
+  "인쇄·공유": "Print & share",
+  "지도": "Map",
+  "문턱": "Threshold",
+  "방법": "Method",
+  "내 동네": "My area",
+  "타입": "Types"
+ }
 }

@@ -15,8 +15,9 @@ header{border-bottom:1px solid var(--line);background:var(--bg)}
 .wrap{max-width:820px;margin:0 auto;padding:0 16px}
 header .wrap{display:flex;align-items:center;gap:12px;height:58px}
 .brand{font-weight:800;font-size:1.15rem;color:var(--text);text-decoration:none}.brand b{color:var(--ink)}
-.brand small{font-weight:500;color:var(--mute);margin-left:6px}
-header a.app{margin-left:auto;font-size:.9rem;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:10px;padding:6px 11px;background:#fff}
+.brand small{font-weight:500;color:var(--mute);margin-left:6px}.brand small i{font-style:normal}
+header .hbtns{margin-left:auto;display:flex;gap:8px;align-items:center;flex:none}
+header .app{font:inherit;font-size:.9rem;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:10px;padding:6px 11px;background:#fff;cursor:pointer;white-space:nowrap}
 .hero{padding:26px 0 8px}
 h1{font-size:1.6rem;margin:0 0 6px;letter-spacing:-.01em}
 .lead{color:var(--mute);margin:0 0 16px}
@@ -53,62 +54,101 @@ footer{color:var(--mute);font-size:.84rem;padding:30px 0 40px;border-top:1px sol
 .proj-info{font-size:.88rem;color:var(--mute);margin:-4px 0 14px}.proj-info a{color:var(--ink)}
 .pbadge{display:inline-block;font-size:.72rem;font-weight:700;color:#fff;background:var(--pc);border-radius:6px;padding:1px 7px;margin:0 6px 4px 0;vertical-align:2px}
 .mile time .pbadge{margin-left:6px}
-@media (max-width:600px){.entry{grid-template-columns:1fr;gap:4px}body{font-size:15px}}
+.konly{display:inline-block;font-size:.72rem;color:var(--mute);border:1px solid var(--line);border-radius:6px;padding:0 6px;margin:0 6px 4px 0;vertical-align:2px}
+@media (max-width:600px){.entry{grid-template-columns:1fr;gap:4px}body{font-size:15px}.brand small i{display:none}header .app{padding:6px 9px}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><a class="brand" href="./"><b>A</b>id<b>P</b>age<small>패치 노트 · AidPage / Atlas / Simulator</small></a><a class="app" href="https://5-jihwan.github.io/aidpage/" target="_blank" rel="noopener">앱 열기 ↗</a></div></header>
+<header><div class="wrap"><a class="brand" href="./"><b>A</b>id<b>P</b>age<small><span id="brandSub">패치 노트</span><i> · AidPage / Atlas / Simulator</i></small></a><div class="hbtns"><button type="button" class="app" id="langBtn" lang="en">English</button><a class="app" id="appLink" href="https://5-jihwan.github.io/aidpage/" target="_blank" rel="noopener">앱 열기 ↗</a></div></div></header>
 <main class="wrap">
   <section class="hero">
-    <h1>무엇이 바뀌었나</h1>
+    <h1 id="h1">무엇이 바뀌었나</h1>
     <div class="projs" id="projs" role="tablist" aria-label="프로젝트"></div><p class="proj-info" id="projInfo"></p>
-    <p class="lead">한 노트에 세 프로젝트(본 사이트 AidPage, 도감 Atlas, 대피 접근 계산 Simulator)를 함께 적고, 위에서 프로젝트를 골라 따로 볼 수 있습니다. 제목을 누르면 왜 바꿨는지, 무엇이 어떻게 바뀌었는지가 펼쳐집니다. 지원 기준(법령·고시)의 변경 이력은 앱 안 '방법·한계' 탭(<a href="https://5-jihwan.github.io/aidpage/">앱 열기</a>)에 따로 있습니다.</p>
+    <p class="lead" id="lead">한 노트에 세 프로젝트(본 사이트 AidPage, 도감 Atlas, 대피 접근 계산 Simulator)를 함께 적고, 위에서 프로젝트를 골라 따로 볼 수 있습니다. 제목을 누르면 왜 바꿨는지, 무엇이 어떻게 바뀌었는지가 펼쳐집니다. 지원 기준(법령·고시)의 변경 이력은 앱 안 '방법·한계' 탭(<a href="https://5-jihwan.github.io/aidpage/">앱 열기</a>)에 따로 있습니다.</p>
     <div class="tools"><input id="q" type="search" placeholder="검색 (예: 대피소, 인쇄, 모바일)" aria-label="검색"><div id="tags"></div></div>
     <div class="mile" id="mile"></div>
   </section>
   <section id="list" aria-live="polite"></section>
 </main>
-<footer class="wrap"><span id="gen"></span> · 기록은 <a href="https://github.com/5-Jihwan/aidpage/commits/main">앱 저장소의 커밋</a>에서 뽑아 사용자 말로 다시 적은 것입니다. 자동 갱신 커밋(실시간 자료·법령 수집)은 뺐습니다.</footer>
+<footer class="wrap"><span id="gen"></span> · <span id="foot">기록은 <a href="https://github.com/5-Jihwan/aidpage/commits/main">앱 저장소의 커밋</a>에서 뽑아 사용자 말로 다시 적은 것입니다. 자동 갱신 커밋(실시간 자료·법령 수집)은 뺐습니다.</span></footer>
 <script>
 const $ = s => document.querySelector(s), esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const REPO = 'https://github.com/5-Jihwan/aidpage/commit/';
-let data, tag = '', proj = '';
+/* 화면 문구. 한국어 쪽 lead·foot은 HTML에 적힌 것을 그대로 쓴다(두 군데에 적지 않으려고) */
+const S = {
+  ko: { title: 'AidPage 패치 노트', sub: '패치 노트', app: '앱 열기 ↗', other: 'English', h1: '무엇이 바뀌었나', projs: '프로젝트', lead: $('#lead').innerHTML, foot: $('#foot').innerHTML,
+    q: '검색 (예: 대피소, 인쇄, 모바일)', search: '검색', all: '전체', allDesc: '세 프로젝트 모두', n: n => `${n}건`, open: '열기 ↗', more: '눌러서 자세히', none: '해당하는 기록이 없습니다.', fail: 'notes.json을 불러오지 못했습니다.',
+    why: '왜 바꿨나', how: '무엇이 어떻게 바뀌었나', where: '어디서 보나', cm: '원 커밋', nodetail: '자세한 설명은 준비 중입니다.', gen: d => `${d} 생성`, konly: '' },
+  en: { title: 'AidPage release notes', sub: 'Release notes', app: 'Open app ↗', other: '한국어', h1: 'What changed', projs: 'Projects',
+    lead: 'These notes cover three projects together: the main site AidPage, the Atlas, and the Simulator for evacuation access. Pick a project above to see it alone. Click a title to see why the change was made and what changed. Changes to the support criteria (laws and public notices) are listed separately in the app\'s "Method & limits" tab (<a href="https://5-jihwan.github.io/aidpage/">open the app</a>).',
+    foot: 'The notes are rewritten in plain words from <a href="https://github.com/5-Jihwan/aidpage/commits/main">the app repository\'s commits</a>. Automatic update commits (live data, law collection) are left out. The English text is an AI translation of the Korean notes and has not been reviewed by a native speaker.',
+    q: 'Search (e.g. shelter, print, mobile)', search: 'Search', all: 'All', allDesc: 'All three projects', n: n => `${n}`, open: 'Open ↗', more: 'Click for details', none: 'No matching entries.', fail: 'Could not load notes.json.',
+    why: 'Why it changed', how: 'What changed and how', where: 'Where to see it', cm: 'Original commits (in Korean)', nodetail: 'Details are being prepared.', gen: d => `Generated ${d}`, konly: 'Korean only' }
+};
+/* 언어: 주소의 ?lang= → 여기서 고른 값 → 앱에서 고른 언어 → 브라우저 언어(앱과 같은 규칙). 한국어가 아니면 영어 */
+const LK = 'aidpage.notes.lang', APPL = ['ko', 'en', 'ja', 'zh', 'vi', 'es', 'fr'], okL = v => v === 'ko' || v === 'en';
+function pickLang() {
+  const u = new URLSearchParams(location.search).get('lang'); if (okL(u)) return u;
+  try { const v = localStorage.getItem(LK); if (okL(v)) return v; const a = localStorage.getItem('safepic.lang'); if (APPL.includes(a)) return a === 'ko' ? 'ko' : 'en'; } catch {}
+  const b = (navigator.languages || [navigator.language || 'ko']).map(x => String(x).toLowerCase().split('-')[0]).find(x => APPL.includes(x));
+  return b === 'ko' ? 'ko' : 'en';
+}
+let data, tag = '', proj = '', lang = pickLang(), T = S[lang];
 const PJ = id => (data.projects || []).find(p => p.id === id) || { id, name: id, color: '#6b7a90' };
 const inProj = x => !proj || (x.project || 'aidpage') === proj;
-fetch('notes.json').then(r => r.json()).then(d => { data = d; init(); }).catch(() => { $('#list').innerHTML = '<p class="empty">notes.json을 불러오지 못했습니다.</p>'; });
+/* 영어 글은 항목의 en에 있다. 없으면 한국어를 그대로 보여 준다 */
+const en = e => lang === 'en' && e.en ? e.en : null;
+const fTitle = e => (en(e) || e).title, fItems = e => (en(e) || e).items || [];
+const fD = (e, k) => { const x = en(e); return x && x[k] != null ? x[k] : (e.detail || {})[k]; };
+const tagName = t => (lang === 'en' && data.tags_en && data.tags_en[t]) || t;
+const setUrl = hash => { const p = new URLSearchParams(); if (proj) p.set('p', proj); if (lang === 'en') p.set('lang', 'en'); const q = p.toString(); history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + (hash ? '#' + hash : '')); };
+function paintStatic() {
+  document.documentElement.lang = lang; document.title = T.title;
+  $('#brandSub').textContent = T.sub; $('#appLink').textContent = T.app; $('#h1').textContent = T.h1; $('#lead').innerHTML = T.lead; $('#foot').innerHTML = T.foot;
+  const b = $('#langBtn'); b.textContent = T.other; b.lang = lang === 'ko' ? 'en' : 'ko';
+  $('#projs').setAttribute('aria-label', T.projs); $('#q').placeholder = T.q; $('#q').setAttribute('aria-label', T.search);
+  if (data) $('#gen').textContent = T.gen(data.generated);
+}
+paintStatic();
+$('#langBtn').addEventListener('click', () => { lang = lang === 'ko' ? 'en' : 'ko'; T = S[lang]; try { localStorage.setItem(LK, lang); } catch {} setUrl(location.hash.slice(1)); paintStatic(); if (data) { paintProjs(); paintSide(); render(); } });
+fetch('notes.json').then(r => r.json()).then(d => { data = d; init(); }).catch(() => { $('#list').innerHTML = `<p class="empty">${T.fail}</p>`; });
 function init() {
-  $('#gen').textContent = `${data.generated} 생성`;
   const hp = new URLSearchParams(location.search).get('p'); if (hp && PJ(hp).name !== hp) proj = hp;
-  $('#projs').innerHTML = [{ id: '', name: '전체', desc: '세 프로젝트 모두', color: '#6b7a90' }, ...(data.projects || [])].map(p => `<button type="button" class="proj${p.id === proj ? ' is-on' : ''}" role="tab" aria-selected="${p.id === proj}" data-p="${p.id}" style="--pc:${p.color}"><i>${data.entries.filter(e => !p.id || (e.project || 'aidpage') === p.id).length}건</i><b>${esc(p.name)}</b><small>${esc(p.desc)}</small></button>`).join('');
-  $('#projs').addEventListener('click', e => { const b = e.target.closest('.proj'); if (!b) return; proj = b.dataset.p; tag = ''; document.querySelectorAll('.proj').forEach(x => { x.classList.toggle('is-on', x === b); x.setAttribute('aria-selected', x === b); }); history.replaceState(null, '', proj ? '?p=' + proj : location.pathname); paintSide(); render(); });
+  paintStatic(); paintProjs();
+  $('#projs').addEventListener('click', e => { const b = e.target.closest('.proj'); if (!b) return; proj = b.dataset.p; tag = ''; document.querySelectorAll('.proj').forEach(x => { x.classList.toggle('is-on', x === b); x.setAttribute('aria-selected', x === b); }); setUrl(''); paintSide(); render(); });
   paintSide();
   $('#tags').addEventListener('click', e => { const b = e.target.closest('.tag'); if (!b) return; tag = tag === b.dataset.t ? '' : b.dataset.t; document.querySelectorAll('.tag').forEach(x => x.classList.toggle('is-on', x.dataset.t === tag)); render(); });
   $('#q').addEventListener('input', render);
   render();
 }
+function paintProjs() {
+  $('#projs').innerHTML = [{ id: '', name: T.all, desc: T.allDesc, color: '#6b7a90' }, ...(data.projects || [])].map(p => `<button type="button" class="proj${p.id === proj ? ' is-on' : ''}" role="tab" aria-selected="${p.id === proj}" data-p="${p.id}" style="--pc:${p.color}"><i>${T.n(data.entries.filter(e => !p.id || (e.project || 'aidpage') === p.id).length)}</i><b>${esc(p.name)}</b><small>${esc((lang === 'en' && p.desc_en) || p.desc)}</small></button>`).join('');
+}
 function paintSide() {
   const p = proj && PJ(proj);
-  $('#projInfo').innerHTML = p ? `${esc(p.desc)} · <a href="${esc(p.url)}" target="_blank" rel="noopener">열기 ↗</a>` : '';
-  $('#mile').innerHTML = (data.milestones || []).filter(inProj).map(m => `<div><time>${esc(m.date)}${proj ? '' : `<span class="pbadge" style="--pc:${PJ(m.project || 'aidpage').color}">${esc(PJ(m.project || 'aidpage').name.replace('AidPage ', ''))}</span>`}</time>${esc(m.text)}</div>`).join('');
+  $('#projInfo').innerHTML = p ? `${esc((lang === 'en' && p.desc_en) || p.desc)} · <a href="${esc(p.url)}" target="_blank" rel="noopener">${T.open}</a>` : '';
+  $('#mile').innerHTML = (data.milestones || []).filter(inProj).map(m => `<div><time>${esc(m.date)}${proj ? '' : `<span class="pbadge" style="--pc:${PJ(m.project || 'aidpage').color}">${esc(PJ(m.project || 'aidpage').name.replace('AidPage ', ''))}</span>`}</time>${esc((lang === 'en' && m.text_en) || m.text)}</div>`).join('');
   const tags = [...new Set(data.entries.filter(inProj).flatMap(e => e.tags || []))];
-  $('#tags').innerHTML = tags.map(t => `<button type="button" class="tag${t === tag ? ' is-on' : ''}" data-t="${esc(t)}">${esc(t)}</button>`).join('');
+  $('#tags').innerHTML = tags.map(t => `<button type="button" class="tag${t === tag ? ' is-on' : ''}" data-t="${esc(t)}">${esc(tagName(t))}</button>`).join('');
 }
 function render() {
   const q = $('#q').value.trim().toLowerCase();
-  const rows = data.entries.filter(e => inProj(e) && (!tag || (e.tags || []).includes(tag)) && (!q || (e.title + ' ' + (e.items || []).join(' ')).toLowerCase().includes(q)));
+  /* 검색은 두 언어 글을 함께 본다 */
+  const hay = e => [e.title, ...(e.items || []), ...(e.en ? [e.en.title, ...(e.en.items || [])] : [])].join(' ').toLowerCase();
+  const rows = data.entries.filter(e => inProj(e) && (!tag || (e.tags || []).includes(tag)) && (!q || hay(e).includes(q)));
   const open = location.hash.slice(1);
-  $('#list').innerHTML = rows.length ? rows.map(e => { const pj = PJ(e.project || 'aidpage'), id = `${pj.id}-${e.date}`; return `<article class="entry${id === open || e.date === open ? ' is-open' : ''}" id="${esc(id)}"><div><time>${esc(e.date)}</time>${e.version ? `<span class="ver">${esc(e.version)}</span>` : ''}</div><div><span class="pbadge" style="--pc:${pj.color}">${esc(pj.name)}</span><h2 title="눌러서 자세히">${esc(e.title)}</h2><ul>${(e.items || []).map(i => `<li>${esc(i)}</li>`).join('')}</ul>${detailHTML(e)}<div class="tags">${(e.tags || []).map(t => `<span>${esc(t)}</span>`).join('')}</div></div></article>`; }).join('') : '<p class="empty">해당하는 기록이 없습니다.</p>';
+  $('#list').innerHTML = rows.length ? rows.map(e => { const pj = PJ(e.project || 'aidpage'), id = `${pj.id}-${e.date}`, ko = lang === 'en' && !e.en; return `<article class="entry${id === open || e.date === open ? ' is-open' : ''}" id="${esc(id)}"${ko ? ' lang="ko"' : ''}><div><time>${esc(e.date)}</time>${e.version ? `<span class="ver">${esc(e.version)}</span>` : ''}</div><div><span class="pbadge" style="--pc:${pj.color}">${esc(pj.name)}</span>${ko ? `<span class="konly" lang="en">${T.konly}</span>` : ''}<h2 title="${T.more}">${esc(fTitle(e))}</h2><ul>${fItems(e).map(i => `<li>${esc(i)}</li>`).join('')}</ul>${detailHTML(e)}<div class="tags">${(e.tags || []).map(t => `<span>${esc(tagName(t))}</span>`).join('')}</div></div></article>`; }).join('') : `<p class="empty">${T.none}</p>`;
   if (open && $('#' + CSS.escape(open))) $('#' + CSS.escape(open)).scrollIntoView();
 }
-/* "전: … → 후: …" 꼴이면 화살표만 강조 */
-const howLi = h => { const m = String(h).match(/^(전:.*?)\s*→\s*(후:.*)$/); return m ? `<li>${esc(m[1])} <span class="arrow">→</span> ${esc(m[2])}</li>` : `<li>${esc(h)}</li>`; };
+/* "전: … → 후: …"(영어는 "Before: … → After: …") 꼴이면 화살표만 강조 */
+const howLi = h => { const m = String(h).match(/^((?:전|Before):.*?)\s*→\s*((?:후|After):.*)$/); return m ? `<li>${esc(m[1])} <span class="arrow">→</span> ${esc(m[2])}</li>` : `<li>${esc(h)}</li>`; };
 function detailHTML(e) {
   const d = e.detail, cms = (d && d.commits && d.commits.length ? d.commits : (e.commits || []).map(h => ({ hash: h, msg: '' })));
-  const cmHTML = `<h3>원 커밋</h3><p class="cm">${cms.map(c => `<a href="${REPO}${esc(c.hash)}" target="_blank" rel="noopener"><code>${esc(c.hash)}</code></a>${esc(c.msg || '')}`).join('<br>')}</p>`;
-  if (!d) return `<div class="detail"><p class="nodetail">자세한 설명은 준비 중입니다.</p>${cmHTML}</div>`;
-  return `<div class="detail"><h3>왜 바꿨나</h3><p>${esc(d.why || '')}</p><h3>무엇이 어떻게 바뀌었나</h3><ul>${(d.how || []).map(howLi).join('')}</ul><h3>어디서 보나</h3><p>${esc(d.where || '')}</p>${cmHTML}</div>`;
+  const cmHTML = `<h3>${T.cm}</h3><p class="cm"${lang === 'en' ? ' lang="ko"' : ''}>${cms.map(c => `<a href="${REPO}${esc(c.hash)}" target="_blank" rel="noopener"><code>${esc(c.hash)}</code></a>${esc(c.msg || '')}`).join('<br>')}</p>`;
+  if (!d) return `<div class="detail"><p class="nodetail">${T.nodetail}</p>${cmHTML}</div>`;
+  return `<div class="detail"><h3>${T.why}</h3><p>${esc(fD(e, 'why') || '')}</p><h3>${T.how}</h3><ul>${(fD(e, 'how') || []).map(howLi).join('')}</ul><h3>${T.where}</h3><p>${esc(fD(e, 'where') || '')}</p>${cmHTML}</div>`;
 }
-document.addEventListener('click', e => { const h = e.target.closest('.entry h2'); if (!h) return; const a = h.closest('.entry'); a.classList.toggle('is-open'); history.replaceState(null, '', a.classList.contains('is-open') ? '#' + a.id : location.pathname); });
+document.addEventListener('click', e => { const h = e.target.closest('.entry h2'); if (!h) return; const a = h.closest('.entry'); a.classList.toggle('is-open'); setUrl(a.classList.contains('is-open') ? a.id : ''); });
 window.addEventListener('hashchange', render);
 </script>
 </body>
