@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "milestones": [
   {
    "date": "2026-08-21",
@@ -99,6 +99,55 @@
   }
  ],
  "entries": [
+  {
+   "date": "2026-12-27",
+   "project": "aidpage",
+   "version": "v=20261227a",
+   "title": "폰에서 지도 검색 결과가 눌리지 않던 것을 고쳤습니다",
+   "tags": [
+    "지도",
+    "모바일",
+    "수정"
+   ],
+   "commits": [
+    "ee6995a"
+   ],
+   "items": [
+    "지도 위 검색 칸에서 동 이름을 치면 나오는 결과 줄이 '표시할 날씨'·'표시할 시설' 단추와 특보 띠에 가려 눌리지 않았습니다. 이제 결과 목록이 그 위에 나옵니다",
+    "컴퓨터의 좁은 창에서 첫 결과 줄의 오른쪽 끝이 단추에 가려지던 것도 함께 고쳐졌습니다"
+   ],
+   "detail": {
+    "why": "폰 화면을 점검하다가 지도 위 검색으로 다른 동을 고를 수 없는 것을 찾았습니다. 처음 들어올 때 나오는 '어디세요?' 창의 검색은 정상이었습니다.",
+    "how": [
+     "전: 결과 목록이 단추 줄 뒤에 깔리고 특보 띠보다 아래에 있음 → 후: 목록이 열려 있는 동안에는 검색 상자가 단추 줄과 특보 띠 위로 올라옴",
+     "폭 360·390(폰), 768(태블릿), 1024·1280(컴퓨터) 화면에서 결과 줄을 눌러 동이 바뀌는 것을 확인했습니다",
+     "결과가 많을 때 아래쪽 줄이 아래 시트에 가려지는 것은 그대로입니다. 글자를 더 쳐서 결과를 줄이면 됩니다",
+     "컴퓨터 화면에서 특보 띠가 떠 있는 동안 검색 칸이 띠에 가려지는 것도 그대로입니다. 띠의 ×를 눌러 닫으면 검색할 수 있습니다"
+    ],
+    "where": "지도 검색 칸",
+    "commits": [
+     {
+      "hash": "ee6995a",
+      "msg": "화면: 지도 검색 결과가 날씨 단추·특보 띠에 가려 눌리지 않던 것 수정"
+     }
+    ]
+   },
+   "en": {
+    "title": "Fixed map search results that could not be tapped on a phone",
+    "items": [
+     "When you typed a neighborhood name in the search box on the map, the result rows were covered by the \"Show\" and \"Facilities\" buttons and by the warning banner, so they could not be tapped. The result list now appears above them.",
+     "In a narrow window on a computer, the right end of the first result row was covered by a button. This is fixed as well."
+    ],
+    "why": "While checking the phone screen, we found that another neighborhood could not be chosen with the search on the map. The search in the \"Where are you?\" window shown on the first visit worked normally.",
+    "how": [
+     "Before: the result list lay behind the row of buttons and below the warning banner → After: while the list is open, the search box rises above the row of buttons and the warning banner",
+     "Checked at widths 360 and 390 (phone), 768 (tablet), and 1024 and 1280 (computer) that pressing a result row changes the neighborhood.",
+     "Unchanged: when there are many results, the lower rows are hidden by the bottom sheet. Type more letters to narrow the results.",
+     "Unchanged: on a computer, the warning banner covers the search box while it is shown. Press × on the banner to close it, and you can search."
+    ],
+    "where": "Search box on the map"
+   }
+  },
   {
    "date": "2026-12-24",
    "project": "aidpage",
