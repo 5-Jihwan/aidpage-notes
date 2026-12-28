@@ -73,7 +73,7 @@ footer{color:var(--mute);font-size:.84rem;padding:30px 0 40px;border-top:1px sol
 <footer class="wrap"><span id="gen"></span> · <span id="foot">기록은 <a href="https://github.com/5-Jihwan/aidpage/commits/main">앱 저장소의 커밋</a>에서 뽑아 사용자 말로 다시 적은 것입니다. 자동 갱신 커밋(실시간 자료·법령 수집)은 뺐습니다.</span></footer>
 <script>
 const $ = s => document.querySelector(s), esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const REPO = 'https://github.com/5-Jihwan/aidpage/commit/';
+const REPO = r => `https://github.com/5-Jihwan/${encodeURIComponent(r || 'aidpage')}/commit/`;  // 항목에 repo가 있으면 그 저장소의 커밋(Atlas는 분리 뒤 aidpage-atlas)
 /* 화면 문구. 한국어 쪽 lead·foot은 HTML에 적힌 것을 그대로 쓴다(두 군데에 적지 않으려고) */
 const S = {
   ko: { title: 'AidPage 패치 노트', sub: '패치 노트', app: '앱 열기 ↗', other: 'English', h1: '무엇이 바뀌었나', projs: '프로젝트', lead: $('#lead').innerHTML, foot: $('#foot').innerHTML,
@@ -144,7 +144,7 @@ function render() {
 const howLi = h => { const m = String(h).match(/^((?:전|Before):.*?)\s*→\s*((?:후|After):.*)$/); return m ? `<li>${esc(m[1])} <span class="arrow">→</span> ${esc(m[2])}</li>` : `<li>${esc(h)}</li>`; };
 function detailHTML(e) {
   const d = e.detail, cms = (d && d.commits && d.commits.length ? d.commits : (e.commits || []).map(h => ({ hash: h, msg: '' })));
-  const cmHTML = `<h3>${T.cm}</h3><p class="cm"${lang === 'en' ? ' lang="ko"' : ''}>${cms.map(c => `<a href="${REPO}${esc(c.hash)}" target="_blank" rel="noopener"><code>${esc(c.hash)}</code></a>${esc(c.msg || '')}`).join('<br>')}</p>`;
+  const cmHTML = `<h3>${T.cm}</h3><p class="cm"${lang === 'en' ? ' lang="ko"' : ''}>${cms.map(c => `<a href="${REPO(e.repo)}${esc(c.hash)}" target="_blank" rel="noopener"><code>${esc(c.hash)}</code></a>${esc(c.msg || '')}`).join('<br>')}</p>`;
   if (!d) return `<div class="detail"><p class="nodetail">${T.nodetail}</p>${cmHTML}</div>`;
   return `<div class="detail"><h3>${T.why}</h3><p>${esc(fD(e, 'why') || '')}</p><h3>${T.how}</h3><ul>${(fD(e, 'how') || []).map(howLi).join('')}</ul><h3>${T.where}</h3><p>${esc(fD(e, 'where') || '')}</p>${cmHTML}</div>`;
 }

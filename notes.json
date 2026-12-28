@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-29",
  "milestones": [
   {
    "date": "2026-08-21",
@@ -99,6 +99,206 @@
   }
  ],
  "entries": [
+  {
+   "date": "2026-12-29",
+   "project": "atlas",
+   "version": "타입 v1.6.0",
+   "title": "타입 기준 전수 검토: 자료 결함과 규칙을 고쳐 42장의 주 타입 표시가 바뀌었습니다",
+   "tags": [
+    "타입",
+    "데이터",
+    "근거",
+    "수정"
+   ],
+   "commits": [
+    "ac5d11b",
+    "0e8712b",
+    "a9c62c2",
+    "7f607d2",
+    "12c7053",
+    "104b470",
+    "19ed393"
+   ],
+   "repo": "aidpage-atlas",
+   "items": [
+    "타입 문턱과 근거 문구를 법령·행정규칙·공식 통계 원문과 대조했습니다. 자료 결함과 규칙을 고치면서 256장 가운데 42장의 주 타입 표시(근접·희미 포함)가 바뀌었습니다",
+    "'마름'은 주 타입에서 빠지고 꼬리표가 됐습니다. 상습가뭄재해지구가 지금 지정돼 있는 17곳에 붙습니다",
+    "'바다'는 국립해양조사원 국가해안선 조사에서 해안선이 1 km 이상인 78곳입니다. 속초·고성·양양 등 6곳이 들어오고 파주·안산 상록구가 빠졌습니다",
+    "정비가 끝나 해제된 자연재해위험개선지구는 세지 않습니다. '물'과 '산'의 지정 조건은 지금 지정된 지구만 봅니다",
+    "'홀로'와 산의 경사 조건도 다른 지표와 같이 상위 25%를 문턱으로 씁니다. 전에는 상위 20%였습니다",
+    "통합시의 구는 교통사고 자료가 시 전체 값이어서 시끼리 견줍니다. 외국인주민 집중거주지역도 통합시는 시 하나로 판정합니다"
+   ],
+   "detail": {
+    "why": "타입 문턱과 근거 문구가 법령·통계 원문과 맞는지 처음부터 끝까지 대조한 적이 없었습니다. 대조해 보니 해제된 지구를 세거나, 격자를 합친 인구를 분모로 쓰거나, 시 전체 값을 구끼리 비교하는 곳이 나왔습니다.",
+    "how": [
+     "전: 마름이 주 타입 가운데 하나(주 타입 4곳) → 후: 주 타입은 물·산·바다 셋, 마름은 상습가뭄재해지구가 지금 지정된 17곳의 꼬리표",
+     "전: 해제된 지구까지 센 위험개선지구 밀도(침수 문턱 3.68곳/100km²) → 후: 지금 지정된 지구만(침수 문턱 1.97곳/100km²)",
+     "전: 바다 = 행정경계가 바다에 닿는지로 판정 → 후: 국가해안선 조사의 해안선 길이 1 km 이상",
+     "전: 산의 경사 조건과 '홀로'는 상위 20% 문턱 → 후: 다른 지표와 같은 상위 25%",
+     "전: 인구 분모가 격자를 합친 값(60곳이 주민등록과 다름) → 후: 주민등록 시군구 총계",
+     "전: 통합시의 구에 시 전체 교통 값을 넣고 구끼리 비교 → 후: 시끼리 비교",
+     "전: 외국인주민 비율 = 외국인주민 수 ÷ 주민등록 인구 → 후: 같은 통계의 총인구로 나눔, 집중거주지역은 통합시를 시 하나로 판정",
+     "막대 근거 줄의 인용과 문구를 원문이 말한 범위로 다시 썼습니다",
+     "원문을 구하지 못한 지침 세 건(재해지도 작성 기준 등에 관한 지침, 자연재해 안전도 진단 지침, 자연재해위험개선지구 관리지침)은 대조하지 못했습니다",
+     "성립하는 곳은 물 102 → 107곳, 산 107 → 102곳, 바다 74 → 78곳, 교통 65 → 58곳, 홀로 52 → 64곳입니다. 주 타입 옆의 표기(지정·부 타입·굵게·복합)까지 치면 74장이 달라졌습니다",
+     "물·산을 전국 256곳의 상위 25%로 정하는 구조는 그대로입니다. 판 번호(dex-v1.7)와 인용 파일도 그대로 두었습니다"
+    ],
+    "where": "Atlas 카드의 타입 표시와 '왜 이 타입인가', 막대 근거 줄, 타입 사전",
+    "commits": [
+     {
+      "hash": "ac5d11b",
+      "msg": "타입 v1.5.0: 마름을 주 타입에서 빼고 꼬리표로 + 서울 안내 문구 + 영문 요약"
+     },
+     {
+      "hash": "0e8712b",
+      "msg": "위험개선지구는 지금 지정된 지구만 센다"
+     },
+     {
+      "hash": "a9c62c2",
+      "msg": "인구 분모를 행안부 시군구 총계로 바로 읽는다"
+     },
+     {
+      "hash": "7f607d2",
+      "msg": "교통: 통합시의 시 전체 값은 시끼리 견준다"
+     },
+     {
+      "hash": "12c7053",
+      "msg": "경사·1인세대 문턱을 상위 25%로 통일하고 산의 성립 근거를 나눠 적는다"
+     },
+     {
+      "hash": "104b470",
+      "msg": "바다는 국가해안선조사로, 근거 문구·인용을 원문에 맞춤 (타입 v1.6.0)"
+     },
+     {
+      "hash": "19ed393",
+      "msg": "2차 심사 반영: 침수 자료 범위·지정 지구 수 표기, 집중거주지역은 시 단위로"
+     }
+    ]
+   },
+   "en": {
+    "title": "Full review of the type criteria: fixing data defects and rules changed the main type shown on 42 cards",
+    "items": [
+     "Checked the type thresholds and the source wording against the statutes, administrative rules and official statistics. Fixing data defects and rules changed the main type shown (including \"near\" and \"faint\") on 42 of the 256 cards.",
+     "\"Drought\" (마름) is no longer a main type and became a tag. It is attached to the 17 districts that have a drought-prone zone (상습가뭄재해지구) currently designated.",
+     "\"Sea\" (바다) now means the 78 districts with 1 km or more of coastline in the national coastline survey of the Korea Hydrographic and Oceanographic Agency. Six districts including Sokcho, Goseong and Yangyang came in, and Paju and Sangnok-gu of Ansan went out.",
+     "Natural-disaster risk zones (자연재해위험개선지구) released after the works were finished are no longer counted. The designation condition for \"Water\" (물) and \"Mountain\" (산) looks only at zones designated now.",
+     "\"Solo\" (홀로) and the slope condition for Mountain now use the top 25% as the threshold, like the other indicators. It was the top 20% before.",
+     "Districts (gu) of multi-district cities are compared among cities, because their traffic accident data is a whole-city value. Concentrated foreign-resident areas are also judged with a multi-district city as one unit."
+    ],
+    "why": "The type thresholds and the source wording had never been checked from start to finish against the statutes and the statistics. The check found places that counted released zones, used a population summed from grid cells as the denominator, or compared whole-city values among districts.",
+    "how": [
+     "Before: Drought was one of the main types (the main type of 4 districts) → After: the main types are Water, Mountain and Sea, and Drought is a tag on the 17 districts that have a drought-prone zone currently designated",
+     "Before: risk-zone density counted released zones as well (flood threshold 3.68 per 100 km²) → After: only zones designated now (flood threshold 1.97 per 100 km²)",
+     "Before: Sea was judged by whether the administrative boundary touches the sea → After: 1 km or more of coastline in the national coastline survey",
+     "Before: the slope condition for Mountain and \"Solo\" used a top 20% threshold → After: the top 25%, the same as the other indicators",
+     "Before: the population denominator was a value summed from grid cells (60 districts differed from resident registration) → After: the resident registration total for each district",
+     "Before: districts of multi-district cities carried the whole-city traffic value and were compared among districts → After: compared among cities",
+     "Before: foreign-resident share = foreign residents ÷ resident registration population → After: divided by the total population in the same statistics, and concentrated areas are judged with a multi-district city as one unit",
+     "Rewrote the citations and wording on the basis line of the bars to the scope the original sources state.",
+     "Three guidelines whose original text we could not obtain were not checked (the guideline on standards for preparing disaster maps, the guideline on natural disaster safety assessment, and the management guideline for natural-disaster risk zones).",
+     "Districts where a type is met: Water 102 → 107, Mountain 107 → 102, Sea 74 → 78, Traffic 65 → 58, Solo 52 → 64. Counting the marks next to the main type (zoned, secondary type, bold, complex), 74 cards changed.",
+     "The structure that sets Water and Mountain at the top 25% of all 256 districts is unchanged. The edition number (dex-v1.7) and the citation file were also left as they are."
+    ],
+    "where": "Type display and \"Why this type\" (왜 이 타입인가) on the Atlas card, basis line of the bars, Type dictionary"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "project": "atlas",
+   "version": "타입 v1.6.0 · 화면",
+   "title": "카드에 국고지원 문턱 계단과 기록 연표를 넣고, 침수 기록이 어디까지 받은 자료인지 적었습니다",
+   "tags": [
+    "문턱",
+    "표기",
+    "데이터"
+   ],
+   "commits": [
+    "4af4d2b",
+    "16c6bd9",
+    "a2ffa4c",
+    "435743a",
+    "8cc3a3a",
+    "211e162"
+   ],
+   "repo": "aidpage-atlas",
+   "items": [
+    "카드의 '국고지원 문턱' 칸에 계단 그림이 생겼습니다. 재정력지수 구간마다 국고지원이 시작되는 피해액(26억~57억 원)을 단으로 그리고, 검은 점으로 이 지역의 자리를 표시합니다",
+    "'기록된 결과' 칸에 연표가 생겼습니다. 국고지원을 받은 재난은 원(넓이는 피해액), 특별재난지역 선포는 마름모로 해마다 찍습니다",
+    "카드를 열면 막대가 자라납니다. 기기의 '움직임 줄이기' 설정을 켜 두면 움직이지 않습니다",
+    "서울 밖 침수 기록은 행안부 침수흔적도 전국판 38,003건 가운데 받아 둔 17,000건(2002~2022년)으로 만든 것입니다. 이 사실과, 2023년 이후 기록이 없어 최근 호우 피해 지역이 '물'로 나오지 않을 수 있다는 점을 지도 범례·타입 사전·시도 표지·카드에 적었습니다",
+    "지구 지정으로 성립한 카드에는 지정된 지구 수를 적고, 붕괴위험지구 밀도 막대를 새로 넣었습니다",
+    "타입 사전에 상위 25%는 이 도감이 정한 값이고 공인 기준이 아니라는 점, 강풍·대설·폭염·한파·지진·산불·화재는 타입에 넣지 않았다는 점을 적었습니다",
+    "영문 화면에 남아 있던 한국어 문구를 정리했습니다"
+   ],
+   "detail": {
+    "why": "문턱 금액과 기록 건수가 글자로만 적혀 있어 내 지역이 어디쯤인지 읽기 어려웠습니다. 서울 밖 침수 기록이 일부만 받아 둔 자료라는 사실도 화면에 없었습니다.",
+    "how": [
+     "전: 문턱 금액을 글자 한 줄로 → 후: 다섯 단 계단 그림과 이 지역의 자리(재정력지수를 확보하지 못한 자치구와 제주는 자리 없이 계단만)",
+     "전: 선포·국고지원 건수를 글자로 → 후: 해마다 찍은 연표(채운 마름모 = 시·군·구 전체 선포, 빈 마름모 = 읍·면·동 단위 선포)",
+     "전: 특별재난지역 선포 횟수가 읍·면·동마다 한 줄인 자료의 줄 수(안동 7회) → 후: 같은 해·같은 재난을 한 건으로 묶음(안동 3건)",
+     "'우심피해 10년' 칸을 뺐습니다. 받아 둔 연보 표가 국고지원 목록과 여러 곳에서 어긋났습니다",
+     "전: 기록 칸에 빠진 것 안내 없음 → 후: 자연재난만·문턱을 넘은 사건만 담았고 사회재난, 문턱 아래 피해, 2025년 이후 사건은 없다고 적음",
+     "전: 지도 범례 안내 두 줄 → 후: 침수 자료 범위를 알리는 줄을 더함, 시도 표지에는 그 시·도로 적힌 침수 기록 건수를 적음",
+     "문턱·기록 설명을 조문에 맞춰 다시 썼습니다(자연재난 구호 및 복구 비용 부담기준 등에 관한 규정 제5조·제8조, 재난안전법 시행령 제69조)",
+     "서울 표지에는 침수 자료가 다른 시·도와 다르다는 점을, 부산·인천 표지에는 산사태 발생 기록에 두 시의 지점이 없다는 점을 적었습니다",
+     "방법 보기의 사양 선택지를 지금 쓰는 p70·p75·p80으로 맞췄습니다",
+     "자료를 다시 만드는 스크립트 13개를 Atlas 저장소로 옮기고 영문 요약(SUMMARY.en.md)을 추가했습니다"
+    ],
+    "where": "Atlas 카드의 '국고지원 문턱'·'기록된 결과' 칸, 지도 범례, 타입 사전, 시도 표지",
+    "commits": [
+     {
+      "hash": "4af4d2b",
+      "msg": "연구 스크립트 13개를 AidPage 저장소에서 옮김"
+     },
+     {
+      "hash": "16c6bd9",
+      "msg": "카드에 문턱 계단·기록 연표·막대 자라기 추가"
+     },
+     {
+      "hash": "a2ffa4c",
+      "msg": "문턱·기록 문구를 조문에 맞춤, 연표 원은 넓이가 피해액에 비례하게"
+     },
+     {
+      "hash": "435743a",
+      "msg": "기록 층: 선포는 사건 수로 세고, 어긋난 우심 칸을 빼고, 그림 두 개를 바로잡는다"
+     },
+     {
+      "hash": "8cc3a3a",
+      "msg": "안정성 판정 이름을 인용한 가늠에 맞춘다"
+     },
+     {
+      "hash": "211e162",
+      "msg": "지도 범례의 침수 자료 문장을 자연스러운 자리에서 줄바꿈"
+     }
+    ]
+   },
+   "en": {
+    "title": "Added threshold steps and a record timeline to the card, and stated how far the collected flood records go",
+    "items": [
+     "The \"National subsidy threshold\" (국고지원 문턱) section of the card now has a step chart. It draws the damage amount at which national subsidy starts (KRW 2.6–5.7 billion) as a step for each fiscal capacity band, and a black dot marks where this district sits.",
+     "The \"Recorded outcomes\" (기록된 결과) section now has a timeline. Disasters that received national subsidy are drawn as circles (area = damage amount) and special disaster area declarations as diamonds, year by year.",
+     "Bars grow when a card opens. They do not move if the device's reduce-motion setting is on.",
+     "Flood records outside Seoul are built from the 17,000 records collected so far (2002–2022) out of the 38,003 in the national flood-trace maps of the Ministry of the Interior and Safety. This fact, and the point that places hit by recent floods may not show as \"Water\" (물) because there are no records after 2022, are now stated in the map legend, the Type dictionary, the province chapter covers and the cards.",
+     "Cards where a type is met through zone designation now state the number of designated zones, and a collapse-zone density bar was added.",
+     "The Type dictionary now states that the top 25% is a value this atlas chose and not an official standard, and that strong wind, heavy snow, heat waves, cold waves, earthquakes, wildfires and fires are not included in the types.",
+     "Cleaned up the Korean wording that was left on the English screens."
+    ],
+    "why": "The threshold amount and the record counts were written only as text, so it was hard to read where your own district stands. The fact that the flood records outside Seoul are a partly collected set was also missing from the screens.",
+    "how": [
+     "Before: the threshold amount as one line of text → After: a five-step chart with this district's position (autonomous districts and Jeju, whose fiscal capacity index has not been obtained, show the steps without a position)",
+     "Before: declaration and national subsidy counts as text → After: a year-by-year timeline (filled diamond = whole district declared, hollow diamond = declared at township level)",
+     "Before: the number of special disaster area declarations was the number of rows in data that has one row per township (Andong 7 times) → After: the same disaster in the same year is grouped as one case (Andong 3 cases)",
+     "Removed the \"10-year severe damage\" (우심피해 10년) cell. The yearbook table we had collected disagreed with the national subsidy list in several places.",
+     "Before: the record section had no note on what is left out → After: it states that it holds only natural disasters and only events above the threshold, and that social disasters, damage below the threshold and events from 2025 on are not there",
+     "Before: two lines of notes in the map legend → After: a line on the scope of the flood data was added, and each province chapter cover states the number of flood records filed under that province",
+     "Rewrote the threshold and record explanations to match the articles (the regulation on cost-sharing standards for natural disaster relief and recovery, arts. 5 and 8; Enforcement Decree of the Framework Act on the Management of Disasters and Safety, art. 69).",
+     "The Seoul chapter cover now states that its flood data differs from that of other provinces, and the Busan and Incheon chapter covers state that the landslide occurrence records have no points in the two cities.",
+     "Aligned the spec options in the Method view with the ones in use now: p70, p75 and p80.",
+     "Moved the 13 scripts that rebuild the data into the Atlas repository and added an English summary (SUMMARY.en.md)."
+    ],
+    "where": "\"National subsidy threshold\" and \"Recorded outcomes\" sections of the Atlas card, map legend, Type dictionary, province chapter covers"
+   }
+  },
   {
    "date": "2026-12-27",
    "project": "aidpage",

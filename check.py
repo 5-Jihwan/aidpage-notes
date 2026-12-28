@@ -19,6 +19,7 @@ for i, e in enumerate(d['entries']):
     for a, b in zip(dt.get('how', []), en.get('how', [])):
         if re.match(r'^전:.*→\s*후:', a) and not re.match(r'^Before: .*→ After: ', b):
             bad.append(f'{tag}: 전→후 줄이 "Before: … → After: …" 꼴이 아님: {b[:50]}')
+bad += [f"{e['date']} {e['title'][:24]}: 모르는 repo {e['repo']}" for e in d['entries'] if e.get('repo') not in (None, 'aidpage-atlas')]  # 틀리면 커밋 링크가 죽는다
 tags = {t for e in d['entries'] for t in e.get('tags', [])}
 bad += [f'tags_en에 없는 태그: {t}' for t in sorted(tags - set(d.get('tags_en', {})))]
 bad += [f"마일스톤 {m['date']}: text_en 없음" for m in d['milestones'] if not m.get('text_en')]
